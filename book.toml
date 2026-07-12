@@ -1,0 +1,43 @@
+[book]
+title = "Zenai"
+authors = ["Nicola Procopio"]
+description = "Un viaggio nelle analogie tra la filosofia Zen e l'ingegneria dei moderni sistemi di Intelligenza Artificiale."
+language = "it"
+src = "src"
+
+[preprocessor.katex]
+optional = true
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "ayu"
+git-repository-url = "https://github.com/nickprock/zenai"
+edit-url-template = "https://github.com/nickprock/zenai/edit/main/{path}"
+site-url = "/zenai/"
+additional-js = ["theme/download-pdf.js"]
+
+[output.html.search]
+enable = true
+limit-results = 15
+use-boolean-and = true
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.pandoc]
+optional = true
+
+[output.pandoc.profile.pdf]
+output-file = "zenai.pdf"
+to = "latex"
+pdf-engine = "xelatex"
+
+[output.pandoc.profile.pdf.variables]
+documentclass = "report"
+title = "Lo Zen e l'Arte dell'AI"
+subtitle = "Un viaggio nelle analogie tra la filosofia Zen e l'ingegneria dei moderni sistemi di Intelligenza Artificiale"
+author = "Nicola Procopio"
+date = "2026"
+lang = "it"
+toc = true

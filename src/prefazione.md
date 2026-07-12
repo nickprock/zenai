@@ -1,0 +1,15 @@
+# Prefazione
+
+C'è un momento preciso in cui smetti di "parlare" con un'intelligenza artificiale e inizi a costruire il mondo in cui vive. Questo libro nasce da quel momento, e da un anno passato a inseguire due interessi che, sulla carta, non dovrebbero avere nulla in comune: l'ingegneria dei sistemi di intelligenza artificiale, che pratico ogni giorno per lavoro, e la filosofia Zen, che ho iniziato a esplorare per curiosità personale — insieme a pratiche come la meditazione e il pranayama, che consiglio a chiunque cerchi di migliorare la propria routine quotidiana, pur sapendo che non sono per tutti.
+
+Sia chiaro fin da subito: sono un professionista dell'AI, non un maestro Zen. Tutto quello che leggerete sui concetti orientali — Shunyata, Shoshin, Kanso, Karma, Koan — viene dalla lettura appassionata di un semplice praticante curioso, non da un'autorità in materia. Se troverete imprecisioni o semplificazioni nei riferimenti filosofici, sono probabilmente mie, e i commenti per correggerle sono sempre benvenuti.
+
+Quello che invece posso offrire con una certa competenza è la parte tecnica: come funzionano davvero gli embedding, le pipeline di RAG, il training di un modello, i suoi limiti strutturali. Ed è qui che è nata l'idea di questo libro. Più lavoravo su questi sistemi, più mi accorgevo che certi concetti Zen — pensati millenni fa per descrivere la mente umana — descrivono con sorprendente precisione anche il comportamento di una rete neurale: il vuoto relazionale di un vettore isolato, la mente che rinasce a ogni nuova sessione di chat, l'impronta karmica lasciata dai dati nei pesi di un modello.
+
+Non è un libro di misticismo applicato all'informatica, né un tentativo di spiritualizzare il machine learning per renderlo più affascinante di quanto già non sia. È, più semplicemente, un esercizio di attenzione: guardare la stessa struttura — la geometria di uno spazio vettoriale, la logica di una pipeline, il comportamento di un modello sotto stress — da due prospettive diverse, e vedere cosa succede quando si sovrappongono.
+
+Ogni capitolo è nato come articolo a sé, pensato per essere letto anche isolatamente. Raccolti insieme, però, seguono un arco preciso: partono da come un modello nasce (l'addestramento, la backpropagation), passano per cosa un modello *è* nella sua unità più piccola (l'embedding), per l'ambiente in cui opera (il context engineering), per il modo in cui dialoga con noi (la mente vuota di ogni sessione), fino ad arrivare al punto dove il parallelismo si rompe: il limite oltre il quale nessuna macchina, per quanto sofisticata, può davvero attraversare.
+
+Questo libro è un progetto in corso, non un'opera conclusa. Nuovi capitoli si aggiungeranno nel tempo, e la struttura stessa potrà cambiare man mano che il parallelismo tra Zen e AI si affina — o, altrettanto onestamente, man mano che ne scopro i limiti.
+
+Buona lettura, e buon dialogo con la vostra prossima sessione vuota.
