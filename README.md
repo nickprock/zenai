@@ -29,6 +29,7 @@ Non sono un esperto di filosofia orientale, solo un professionista dell'AI con u
 
 **Appendice**
 - Glossario dei principi Zen applicati al Context Engineering
+- [Bibliografia](./src/bibliografia.md)
 
 ## Licenza
 
