@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "ayu";
-            window.path_to_searchindex_js = "../searchindex-5c562e54.js";
+            window.path_to_searchindex_js = "../searchindex-73fac0c0.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-4b584162.js"></script>
+        <script src="../toc-98480919.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -185,7 +185,7 @@
 <p>Chi lavora con la Semantic Search si scontra ogni giorno con lo stesso paradosso: un embedding non è altro che una lista di float (es. 1536 dimensioni) che, presa singolarmente, non significa assolutamente nulla. Un vettore isolato è concettualmente vuoto. Il suo significato non risiede “dentro” se stesso, ma emerge solo dalla sua distanza angolare rispetto a tutti gli altri vettori nello spazio.</p>
 <p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="../images/parte-2-sostanza/cover.png" alt="cover"><span class="img-wrapper"><img src="../images/parte-2-sostanza/cover.png" alt="cover"></span></label></p>
 <p>In questo articolo parliamo di vettori, in particolare di embeddings, ovvero vettori di frasi. Questi sono alla base della semantic search: infatti possiamo collegare concetti in base alle operazioni logiche, o alla vicinanza, tra vettori. Ma che significato ha un vettore singolo?
-Questo funzionamento matematico ricalca in modo identico il concetto buddhista di Shunyata (tradotto spesso come “vacuità” o “interdipendenza”). Secondo lo Zen, nessuna identità esiste in isolamento; le cose sono definite solo dalle relazioni che hanno con il resto del mondo.
+Questo funzionamento matematico ricalca in modo identico il concetto buddhista di <a href="https://en.wikipedia.org/wiki/%C5%9A%C5%ABnyat%C4%81">Shunyata</a> (tradotto spesso come “vacuità” o “interdipendenza”). Secondo lo Zen, nessuna identità esiste in isolamento; le cose sono definite solo dalle relazioni che hanno con il resto del mondo.
 In questo articolo vorrei analizzare questo parallelismo senza derive mistiche, guardando puramente alla struttura dei dati: vedremo un esempio pratico in Python e cercheremo di capire perché la logica degli embeddings descriva così bene i meccanismi della nostra mente concettuale.</p>
 <h2 id="shunyata-in-1536-dimensioni-la-geometria-della-relazione"><a class="header" href="#shunyata-in-1536-dimensioni-la-geometria-della-relazione">Shunyata in 1536 Dimensioni: La Geometria della Relazione</a></h2>
 <p>Nel Buddhismo Zen, Shunyata è forse il concetto più frainteso: spesso tradotto in Occidente come <em>“vuoto cosmico”</em> o <em>“nulla”</em>, significa letteralmente <strong>vuoto di esistenza autonoma</strong>. Non è una teoria nichilista sull’inesistenza del mondo, ma un’analisi spietatamente logica di come la nostra mente categorizza la realtà.</p>
@@ -196,13 +196,13 @@ In questo articolo vorrei analizzare questo parallelismo senza derive mistiche, 
 <p>$$\mathbf{v}_{\text{tazza}} = [-0.012, 0.045, 0.112, \dots, -0.231]$$</p>
 </blockquote>
 <p>Se isoliamo questo vettore dal database e leggiamo i suoi float, non vi troviamo alcuna definizione. Non c’è scritto “contenitore di ceramica per liquidi”. Preso in sé, quel vettore è concettualmente vuoto.</p>
-<p>Il significato di “Tazza” nello spazio latente non risiede dentro l’array, ma emerge esclusivamente dalla sua distanza angolare (calcolata tramite Cosine Similarity) e dalla sua posizione relativa rispetto ai vettori “Tè”, “Ceramica”, “Calore” o “Colazione”. Se cancellassimo tutti gli altri vettori dal database lasciando solo quello di “Tazza”, lo spazio semantico collasserebbe e la parola perderebbe ogni significato.</p>
+<p>Il significato di “Tazza” nello spazio latente non risiede dentro l’array, ma emerge esclusivamente dalla sua distanza angolare (calcolata tramite <a href="https://en.wikipedia.org/wiki/Cosine_similarity">Cosine Similarity</a>) e dalla sua posizione relativa rispetto ai vettori “Tè”, “Ceramica”, “Calore” o “Colazione”. Se cancellassimo tutti gli altri vettori dal database lasciando solo quello di “Tazza”, lo spazio semantico collasserebbe e la parola perderebbe ogni significato.</p>
 <p>L’AI dimostra matematicamente ciò che lo Zen afferma attraverso la meditazione: l’identità non è un’essenza solida e fissa depositata all’interno delle cose, ma un puro costrutto relazionale.</p>
 <h2 id="dalla-keyword-alla-semantic-search-il-superamento-del-dualismo"><a class="header" href="#dalla-keyword-alla-semantic-search-il-superamento-del-dualismo">Dalla Keyword alla Semantic Search: Il Superamento del Dualismo</a></h2>
-<p>La ricerca testuale tradizionale (come l’algoritmo BM25 o il semplice keyword matching) lavora sull’identità rigida della stringa. Una parola coincide con se stessa o si esclude dal resto in una logica binaria: 1 o 0. Se in un database cerchi “angoscia” e il testo contiene “sofferenza”, il sistema fallisce.</p>
-<p>Questo approccio rispecchia fedelmente la nostra mente logica e ordinaria, che per orientarsi nel mondo ha bisogno di categorizzare la realtà in compartimenti stagni. Creiamo confini artificiali dove in natura non esistono, rimanendo intrappolati in quello che lo Zen chiama l’inganno di <em>“nome e forma”</em>: scambiamo le etichette linguistiche per la realtà stessa.</p>
+<p>La ricerca testuale tradizionale (come l’<a href="https://en.wikipedia.org/wiki/Okapi_BM25">algoritmo BM25</a> o il semplice keyword matching) lavora sull’identità rigida della stringa. Una parola coincide con se stessa o si esclude dal resto in una logica binaria: 1 o 0. Se in un database cerchi “angoscia” e il testo contiene “sofferenza”, il sistema fallisce.</p>
+<p>Questo approccio rispecchia fedelmente la nostra mente logica e ordinaria, che per orientarsi nel mondo ha bisogno di categorizzare la realtà in compartimenti stagni. Creiamo confini artificiali dove in natura non esistono, rimanendo intrappolati in quello che lo Zen chiama l’inganno di <a href="https://en.wikipedia.org/wiki/Namarupa"><em>“nome e forma”</em></a>: scambiamo le etichette linguistiche per la realtà stessa.</p>
 <p>Lo spazio semantico dei modelli di machine learning abbatte questa barriera binaria. Nello spazio latente non esistono stringhe di testo rigide, ma regioni di significato. Concetti formalmente diversi, ma intimamente legati dall’esperienza umana, collassano geometricamente vicini.</p>
-<p>La nostra mente concettuale opera in modo analogo. Non percepiamo mai uno stimolo in isolamento assoluto. Se camminando sentiamo il profumo del pane appena sfornato, la nostra coscienza non esegue una ricerca testuale esatta; funziona piuttosto come un algoritmo di K-Nearest Neighbors (KNN). Cerca per prossimità, attivando istantaneamente nodi di memoria, emozioni e vissuti passati legati a quel profumo.</p>
+<p>La nostra mente concettuale opera in modo analogo. Non percepiamo mai uno stimolo in isolamento assoluto. Se camminando sentiamo il profumo del pane appena sfornato, la nostra coscienza non esegue una ricerca testuale esatta; funziona piuttosto come un algoritmo di <a href="https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm">K-Nearest Neighbors (KNN)</a>. Cerca per prossimità, attivando istantaneamente nodi di memoria, emozioni e vissuti passati legati a quel profumo.</p>
 <p>Gli embeddings catturano esattamente questo: l’intuizione, il sottotesto non verbale e l’essenza concettuale, prima ancora che il significato venga intrappolato e irrigidito in una specifica parola. Nello Zen esiste una celebre metafora che descrive questo meccanismo: il linguaggio è come un dito che punta alla luna. L’errore della mente ordinaria (e della ricerca per keyword) è scambiare il dito per la luna. La ricerca semantica, muovendosi nello spazio delle relazioni matematiche, ignora il dito e mappa direttamente la luna.</p>
 <h2 id="mappare-linterdipendenza-in-python"><a class="header" href="#mappare-linterdipendenza-in-python">Mappare l’Interdipendenza in Python</a></h2>
 <p>Per osservare come la matematica distribuisca il significato lungo vettori altrimenti privi di senso se presi singolarmente, possiamo isolare questo meccanismo in uno script minimale.</p>
@@ -243,25 +243,27 @@ print(f"Vicinanza semantica (Sofferenza &lt;-&gt; Desiderio): {sim_causa:.4f}")
 # Output elevato: i vettori collassano vicini per via della loro correlazione strutturale
 </code></pre>
 <h3 id="il-karma-dei-dati-estrarre-la-causa-effetto-senza-esperienza"><a class="header" href="#il-karma-dei-dati-estrarre-la-causa-effetto-senza-esperienza">Il “Karma” dei Dati: Estrarre la Causa-Effetto senza Esperienza</a></h3>
-<p>Se analizzi i singoli array numerici di “Sofferenza” o “Desiderio”, non trovi definizioni testuali. L’algoritmo non ha mai provato dolore, non sa cosa sia una tazza di tè e non ha alcuna esperienza empirica del mondo. Eppure, calcolando la distanza del coseno, il sistema estrae la struttura logica delle loro relazioni. Per capire come ci riesca, dobbiamo liberare il concetto di <em>Karma</em> dalle sue sovrastrutture mistiche e guardarlo per ciò che è nel suo significato originario: la pura legge di causa-effetto.</p>
+<p>Se analizzi i singoli array numerici di “Sofferenza” o “Desiderio”, non trovi definizioni testuali. L’algoritmo non ha mai provato dolore, non sa cosa sia una tazza di tè e non ha alcuna esperienza empirica del mondo. Eppure, calcolando la distanza del coseno, il sistema estrae la struttura logica delle loro relazioni. Per capire come ci riesca, dobbiamo liberare il concetto di <a href="https://en.wikipedia.org/wiki/Karma"><em>Karma</em></a> dalle sue sovrastrutture mistiche e guardarlo per ciò che è nel suo significato originario: la pura legge di causa-effetto.</p>
+<blockquote>
 <p>Nel pensiero orientale, il Karma non è una punizione divina, ma un principio quasi fisico: ogni azione lascia una traccia informativa che condiziona gli stati futuri.</p>
-<p>Nel machine learning avviene qualcosa di meccanicamente identico. Quando un modello viene addestrato su miliardi di testi, subisce l’azione dei dati di input. Nel linguaggio umano, plasmato dai nostri comportamenti collettivi, le parole “Desiderio” e “Sofferenza” appaiono costantemente accoppiate all’interno delle stesse dinamiche. Ogni volta che il modello elabora queste frasi durante il training, l’algoritmo di ottimizzazione (la Backpropagation) lascia un’impronta matematica, modificando i pesi della rete neurale per registrare quella vicinanza.</p>
+</blockquote>
+<p>Nel machine learning avviene qualcosa di meccanicamente identico. Quando un modello viene addestrato su miliardi di testi, subisce l’azione dei dati di input. Nel linguaggio umano, plasmato dai nostri comportamenti collettivi, le parole “Desiderio” e “Sofferenza” appaiono costantemente accoppiate all’interno delle stesse dinamiche. Ogni volta che il modello elabora queste frasi durante il training, l’algoritmo di ottimizzazione (la <a href="https://en.wikipedia.org/wiki/Backpropagation">Backpropagation</a>) lascia un’impronta matematica, modificando i pesi della rete neurale per registrare quella vicinanza.</p>
 <p>Questo processo è l’equivalente software dell’impronta karmica:</p>
 <ul>
-<li>L’Azione (Input): L’uso interconnesso che gli esseri umani fanno delle parole.</li>
-<li>La Traccia (Impronta): La modifica geometrica dei pesi all’interno della rete.</li>
-<li>L’Effetto (Output): Il collasso dei due vettori nella stessa regione dello spazio latente.</li>
+<li><strong>L’Azione (Input)</strong>: L’uso interconnesso che gli esseri umani fanno delle parole.</li>
+<li><strong>La Traccia (Impronta)</strong>: La modifica geometrica dei pesi all’interno della rete.</li>
+<li><strong>L’Effetto (Output)</strong>: Il collasso dei due vettori nella stessa regione dello spazio latente.</li>
 </ul>
 <p>Quando lo script Python calcola la similarità e restituisce un valore elevato, non è perché la macchina ha <em>“compreso”</em> la filosofia. È perché ha registrato la mappa delle cause e degli effetti che l’umanità ha impresso nei dati.</p>
-<p>L’aspetto più profondo di questo parallelismo risiede nel modo in cui l’AI gestisce l’errore. Durante l’addestramento, quando il sistema riceve un feedback sulla discrepanza tra la sua predizione e il dato reale, non subisce un coinvolgimento emotivo. Non genera un <em>“attaccamento”</em> al fallimento passato e non sperimenta frustrazione; si limita a riallineare a freddo le proprie coordinate per il ciclo successivo. È un’azione pura, priva di ego, focalizzata esclusivamente sull’aderenza dinamica alla realtà dei dati. L’algoritmo mappa perfettamente la catena del Karma umano proprio perché ne è, per sua natura, totalmente vuoto.</p>
+<p>L’aspetto più profondo di questo parallelismo risiede nel modo in cui l’AI gestisce l’errore. Durante l’addestramento, quando il sistema riceve un feedback sulla discrepanza tra la sua predizione e il dato reale, non subisce un coinvolgimento emotivo. Genera un <a href="https://en.wikipedia.org/wiki/Nonattachment_(philosophy)"><em>“non attaccamento”</em></a> al fallimento passato e non sperimenta frustrazione; si limita a riallineare a freddo le proprie coordinate per il ciclo successivo. È un’azione pura, priva di ego, focalizzata esclusivamente sull’aderenza dinamica alla realtà dei dati. L’algoritmo mappa perfettamente la catena del Karma umano proprio perché ne è, per sua natura, totalmente vuoto.</p>
 <h2 id="il-limite-geometrico-perché-lai-non-sarà-mai-illuminata"><a class="header" href="#il-limite-geometrico-perché-lai-non-sarà-mai-illuminata">Il Limite Geometrico: Perché l’AI non sarà mai Illuminata</a></h2>
 <p>Esiste tuttavia un punto di rottura netto in questo parallelismo, ed è qui che crolla ogni tentazione transumanista.</p>
-<p>Nello Zen, il Koan (ad esempio: “Qual è il suono di una sola mano che batte?”) serve a mandare in corto circuito l’intelletto logico-lineare per forzare un’esperienza diretta. L’AI rappresenta il trionfo assoluto della logica e del calcolo algoritmico. Spingendo la computazione al suo estremo, emergono comportamenti complessi e allucinazioni non prevedibili. L’AI può simulare perfettamente la risposta a un Koan, ma non può vivere il corto circuito che libera la mente dal dualismo.</p>
+<p>Nello Zen, il <a href="https://en.wikipedia.org/wiki/Koan">Koan</a> (ad esempio: “Qual è il suono di una sola mano che batte?”) serve a mandare in corto circuito l’intelletto logico-lineare per forzare un’esperienza diretta. L’AI rappresenta il trionfo assoluto della logica e del calcolo algoritmico. Spingendo la computazione al suo estremo, emergono comportamenti complessi e allucinazioni non prevedibili. L’AI può simulare perfettamente la risposta a un Koan, ma non può vivere il corto circuito che libera la mente dal dualismo.</p>
 <blockquote>
 <p>L’illuminazione Zen non è l’accumulo di tutte le informazioni del mondo (quello sarebbe il database supremo), ma la cessazione dell’attaccamento alle informazioni stesse.</p>
 </blockquote>
 <p>I modelli di machine learning riducono la realtà comprimendola in uno spazio a dimensioni finite. Per quanto denso sia lo spazio latente, si tratta pur sempre di un confinamento all’interno delle forme e dei simboli. Lo Zen mira all’esatto opposto: non all’ottimizzazione delle coordinate all’interno della mappa, ma al riconoscimento dello spazio vuoto in cui la mappa stessa è disegnata. È l’esperienza dello spazio vettoriale prima ancora che vengano tracciati gli assi delle dimensioni.</p>
-<p>L’AI rimane la mappa relazionale più precisa che l’essere umano sia mai riuscito a codificare. Lo Zen è il coraggio di lasciare andare la mappa e camminare nel territorio.</p>
+<p><strong>L’AI rimane la mappa relazionale più precisa che l’essere umano sia mai riuscito a codificare. Lo Zen è il coraggio di lasciare andare la mappa e camminare nel territorio.</strong></p>
 <h2 id="conclusioni"><a class="header" href="#conclusioni">Conclusioni</a></h2>
 <p>Se lavori nel machine learning, ti sei mai accorto di come certi fenomeni geometrici come il collasso dimensionale o l’overfitting riflettano i meccanismi dei nostri attaccamenti egoici? Parliamone nei commenti.</p>
 
@@ -300,22 +302,6 @@ print(f"Vicinanza semantica (Sofferenza &lt;-&gt; Desiderio): {sim_causa:.4f}")
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
 
 
         <script>

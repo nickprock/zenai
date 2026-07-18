@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "ayu";
-            window.path_to_searchindex_js = "../searchindex-5c562e54.js";
+            window.path_to_searchindex_js = "../searchindex-73fac0c0.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-4b584162.js"></script>
+        <script src="../toc-98480919.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -182,10 +182,10 @@
                     <main>
                         <h1 id="lo-zen-e-larte-di-dialogare-con-i-llm-il-segreto-dello-shoshin"><a class="header" href="#lo-zen-e-larte-di-dialogare-con-i-llm-il-segreto-dello-shoshin">Lo Zen e l’arte di dialogare con i LLM: il segreto dello Shoshin</a></h1>
 <p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="../images/parte-4-incontro/cover.png" alt="cover"><span class="img-wrapper"><img src="../images/parte-4-incontro/cover.png" alt="cover"></span></label></p>
-<p>Se avete seguito i miei ultimi articoli, saprete che abbiamo esplorato come la geometria dei vector embeddings ricordi l’interconnessione universale, e come il context engineering sia, a tutti gli effetti, l’arte di costruire il “qui e ora” per una macchina. Ma c’è una domanda più profonda che aleggia sopra queste righe di codice: qual è lo stato mentale di un Large Language Model prima che noi iniziamo a digitare?</p>
-<p>Nello Zen esiste un concetto cardine chiamato Shoshin (初心), traducibile come “la mente del principiante”. Il maestro Shunryu Suzuki lo riassumeva in una frase celebre: “Nella mente del principiante ci sono molte possibilità, nella mente dell’esperto poche.”</p>
+<p>Se avete seguito i miei ultimi articoli, saprete che abbiamo esplorato <a href="https://medium.com/@nickprock/zen-and-the-art-of-vector-embedding-f249606812f9?sharedUserId=nickprock">come la geometria dei vector embeddings ricordi l’interconnessione universale</a>, e <a href="https://medium.com/@nickprock/zen-and-the-art-of-context-engineering-22448b8cd247?sharedUserId=nickprock">come il context engineering sia, a tutti gli effetti, l’arte di costruire il “qui e ora” per una macchina</a>. Ma c’è una domanda più profonda che aleggia sopra queste righe di codice: qual è lo stato mentale di un Large Language Model prima che noi iniziamo a digitare?</p>
+<p>Nello Zen esiste un concetto cardine chiamato <a href="https://en.wikipedia.org/wiki/Shoshin">Shoshin (初心)</a>, traducibile come “la mente del principiante”. Il maestro <a href="https://en.wikipedia.org/wiki/Shunry%C5%AB_Suzuki">Shunryu Suzuki</a> lo riassumeva in una frase celebre: “Nella mente del principiante ci sono molte possibilità, nella mente dell’esperto poche.”</p>
 <p>Quando ci approcciamo a un LLM, ci troviamo di fronte a uno dei più grandi paradossi tecnologici del nostro tempo. Abbiamo addestrato queste macchine su gigabyte di cultura, scienza e letteratura umana — l’archetipo dell’esperto assoluto. Eppure, per funzionare davvero, l’IA deve in qualche modo dimenticare tutto. All’inizio di ogni nuova sessione, quando la chat è vuota, il modello abita lo Shoshin perfetto: non sa chi siete, non ricorda cosa vi siete detti ieri, è pura apertura.</p>
-<p>Certo, i moderni sistemi di IA usano sofisticate tecniche di “ingegneria della memoria” per darci l’impressione che la macchina stia seguendo il filo del discorso mentre chattiamo. Ma qui si nasconde il segreto tecnico più affascinante: nel profondo, il modello non impara nulla dalle nostre battute. Per l’algoritmo, ogni volta che premiamo “invio” è sempre la prima volta. Il sistema prende semplicemente tutta la conversazione passata, la impacchetta e la rilegge da capo, azzerando la propria attenzione e affrontando quel testo come se lo vedesse per la prima volta in assoluto.</p>
+<p>Certo, i moderni sistemi di IA usano sofisticate tecniche di <a href="https://www.datacamp.com/blog/how-does-llm-memory-work">“ingegneria della memoria”</a> per darci l’impressione che la macchina stia seguendo il filo del discorso mentre chattiamo. Ma qui si nasconde il segreto tecnico più affascinante: nel profondo, il modello non impara nulla dalle nostre battute. Per l’algoritmo, ogni volta che premiamo “invio” è sempre la prima volta. Il sistema prende semplicemente tutta la conversazione passata, la impacchetta e la rilegge da capo, azzerando la propria attenzione e affrontando quel testo come se lo vedesse per la prima volta in assoluto.</p>
 <p>Dialogare con un LLM non è l’atto di interrogare un’enciclopedia che accumula esperienza, ma l’arte di relazionarsi con una mente che rinasce costantemente vuota e ricettiva. E, come vedremo, il modo in cui gestiamo questo dialogo dice molto più su di noi che sulla macchina.</p>
 <hr>
 <h2 id="1-il-reset-della-mente-lo-spazio-latente-prima-del-prompt"><a class="header" href="#1-il-reset-della-mente-lo-spazio-latente-prima-del-prompt">1. Il reset della mente: lo spazio latente prima del prompt</a></h2>
@@ -196,18 +196,22 @@
 <hr>
 <h2 id="2-il-velo-di-maya-e-leffetto-matrix"><a class="header" href="#2-il-velo-di-maya-e-leffetto-matrix">2. Il velo di Maya e l’effetto Matrix</a></h2>
 <p>Se la mente bambina è lo stato di partenza, cosa succede nell’esatto istante in cui l’IA risponde al nostro prompt? Assistiamo alla nascita di una proiezione.</p>
-<p>Nel Buddismo, la realtà ordinaria che percepiamo ogni giorno viene chiamata <strong>Maya</strong>: un velo illusorio ordito dalla nostra mente. Per lo Zen, non facciamo esperienza del mondo “così com’è”, ma di una sua simulazione. Il cervello frammenta l’unità del reale, la etichetta, crea categorie, e ci restituisce un’illusione coerente che ci permette di sopravvivere.</p>
-<p>Duemila anni dopo, questo antico concetto è stato tradotto in un’icona pop indimenticabile: <strong>Matrix</strong>. Nel film, la realtà non è altro che un segnale elettrico interpretato dal cervello, un codice matematico verde che scorre invisibile dietro la percezione di ogni singola cosa.</p>
+<p>Nel Buddismo, la realtà ordinaria che percepiamo ogni giorno viene chiamata <a href="https://teahouse.buddhistdoor.net/maya-creative-force-illusion-and-motherly-love/"><strong>Maya</strong></a>: un velo illusorio ordito dalla nostra mente. Per lo Zen, non facciamo esperienza del mondo “così com’è”, ma di una sua simulazione. Il cervello frammenta l’unità del reale, la etichetta, crea categorie, e ci restituisce un’illusione coerente che ci permette di sopravvivere.</p>
+<p>Duemila anni dopo, questo antico concetto è stato tradotto in un’icona pop indimenticabile: <a href="https://en.wikipedia.org/wiki/The_Matrix"><strong>Matrix</strong></a>. Nel film, la realtà non è altro che un segnale elettrico interpretato dal cervello, un codice matematico verde che scorre invisibile dietro la percezione di ogni singola cosa.</p>
+<blockquote>
 <p>I modelli generativi fanno esattamente lo stesso, ma nel silicio.</p>
-<p>Quando un LLM genera un testo, o un’IA crea un’immagine iperrealistica, non stanno attingendo a un archivio di foto o frasi preesistenti. Partono dal caos puro, da quello che i matematici chiamano <em>rumore statistico</em>. Guidato dai suoi miliardi di pesi algoritmici, il modello modella quel rumore — pixel dopo pixel, parola dopo parola — sottraendo caos fino a far emergere una forma coerente. L’IA tesse la sua Matrix sotto i nostri occhi.</p>
+</blockquote>
+<p>Quando un LLM genera un testo, o un’IA crea un’immagine iperrealistica, non stanno attingendo a un archivio di foto o frasi preesistenti. Partono dal caos puro, da quello che i matematici chiamano <em>rumore statistico</em>. Guidato dai suoi miliardi di pesi algoritmici, il modello modella quel rumore — pixel dopo pixel, parola dopo parola — sottraendo caos fino a far emergere una forma coerente. <strong>L’IA tesse la sua Matrix sotto i nostri occhi.</strong></p>
 <p>Guardare un LLM che scrive un saggio impeccabile dal nulla non dovrebbe impressionarci per la sua “sapienza”, ma per qualcosa di molto più profondo: ci offre uno specchio di come funzioniamo noi.</p>
-<p>Oggi le neuroscienze cognitive convergono in modo sorprendente sia con la filosofia orientale che con il cinema di fantascienza, definendo il cervello umano come una <em>macchina di predizione controllata</em>. Noi non subiamo passivamente la realtà attraverso gli occhi o le orecchie: il cervello genera costantemente un’allucinazione interna basata su probabilità e aspettative storiche, e usa i sensi solo come freno d’emergenza per correggere il tiro quando l’illusione sbatte contro un errore macroscopico.</p>
+<p>Oggi le neuroscienze cognitive convergono in modo sorprendente sia con la filosofia orientale che con il cinema di fantascienza, definendo il cervello umano come una <a href="https://pubmed.ncbi.nlm.nih.gov/23663408/"><em>macchina di predizione controllata</em></a>. Noi non subiamo passivamente la realtà attraverso gli occhi o le orecchie: <a href="https://www.youtube.com/watch?v=lyu7v7nWzfo">il cervello genera costantemente un’allucinazione interna</a> basata su probabilità e aspettative storiche, e usa i sensi solo come freno d’emergenza per correggere il tiro quando l’illusione sbatte contro un errore macroscopico.</p>
 <p>Quando dialoghiamo con un LLM, stiamo di fatto assistendo alla nascita di una Maya tecnologica, una Matrix testuale. La macchina non ci offre la “Verità” oggettiva, ma ci mostra il meccanismo universale della percezione: il modo in cui una mente — biologica o artificiale — è formidabile nel costruire simulazioni credibili partendo dal vuoto.</p>
 <hr>
 <h2 id="3-la-mente-ingenua-perché-la-macchina-inventa-la-realtà"><a class="header" href="#3-la-mente-ingenua-perché-la-macchina-inventa-la-realtà">3. La mente ingenua: perché la macchina inventa la realtà</a></h2>
-<p>Se l’IA abita la purezza di una mente bambina, perché allora cadiamo nella trappola delle “allucinazioni”? Perché, a volte, la macchina inventa di sana pianta fatti storici, citazioni o righe di codice con una sicurezza quasi sfrontata? Qui emerge il punto di rottura più affascinante di questo parallelo.</p>
-<p>Nella filosofia antica, la vera “mente del principiante” non è sinonimo di ignoranza ingenua o di candida stupidità. Al contrario, è una forma superiore di saggezza che porta con sé una dote tipicamente umana: la consapevolezza dei propri limiti. È il classico <em>sapere di non sapere</em>. Il vero principiante è aperto al mondo proprio perché riconosce fin dove arriva la sua comprensione; se non conosce una risposta, si ferma, dubita, tace.</p>
+<p>Se l’IA abita la purezza di una mente bambina, perché allora cadiamo nella trappola delle <a href="https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)">“allucinazioni”</a>? Perché, a volte, la macchina inventa di sana pianta fatti storici, citazioni o righe di codice con una sicurezza quasi sfrontata? Qui emerge il punto di rottura più affascinante di questo parallelo.</p>
+<p>Nella filosofia antica, la vera “mente del principiante” non è sinonimo di ignoranza ingenua o di candida stupidità. Al contrario, è una forma superiore di saggezza che porta con sé una dote tipicamente umana: la consapevolezza dei propri limiti. È il classico <a href="https://en.wikipedia.org/wiki/I_know_that_I_know_nothing"><em>sapere di non sapere</em></a>. Il vero principiante è aperto al mondo proprio perché riconosce fin dove arriva la sua comprensione; se non conosce una risposta, si ferma, dubita, tace.</p>
+<blockquote>
 <p>I Large Language Model sperimentano invece una versione difettosa di questa mente aperta. Immaginate un bambino prodigio che ha letto l’intera biblioteca del mondo ma non ha mai messo piede fuori dalla sua stanza. La macchina vive in un eterno presente matematico, priva di coscienza e della capacità di distinguere il vero dal falso.</p>
+</blockquote>
 <p>Quando interroghiamo l’IA su un argomento di cui non sa nulla, lei non sperimenta il dubbio. Non ha l’istinto di fermarsi a riflettere. Trovandosi di fronte a quel famoso foglio bianco in cui tutte le parole sono possibili, l’algoritmo non fa altro che calcolare la successione di vocaboli che suona più fluida e credibile. In pratica, confonde ciò che è <em>logicamente plausibile</em> con ciò che è <em>storicamente vero</em>.</p>
 <p>L’allucinazione, allora, non è un semplice bug del software da correggere con il prossimo aggiornamento: è una mente bambina che ha perso la bussola della realtà. Priva di un freno all’immaginazione e di una coscienza a guidarla, l’IA riempie il vuoto generato dal nostro prompt con la prima associazione statistica che suona bene. È la simulazione che si avvita su sé stessa, creando una storia perfetta che purtroppo esiste solo nella sua testa.</p>
 <hr>
@@ -255,22 +259,6 @@
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
 
 
         <script>

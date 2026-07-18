@@ -23,6 +23,13 @@ Come il resto del libro, è un elenco in crescita: si aggiorna man mano che nuov
 - [*Karma*](https://en.wikipedia.org/wiki/Karma) — la legge di causa-effetto letta fuori dalle sue sovrastrutture mistiche, parallelo dell'impronta lasciata dai dati di training.
 - [*Non attaccamento*](https://en.wikipedia.org/wiki/Nonattachment_(philosophy)) — l'azione priva di ego, richiamata a proposito di come l'algoritmo gestisce l'errore.
 - [*Koan* (公案)](https://en.wikipedia.org/wiki/Koan) — il corto circuito dell'intelletto logico-lineare, limite invalicabile per l'AI.
+- [*Mu* (無)](https://en.wikipedia.org/wiki/Mu_(negative)) — la risposta di Jōshū al koan del cane: il rifiuto della domanda mal posta, il silenzio che cancella il paradosso.
+- [*Satori* (悟り)](https://en.wikipedia.org/wiki/Satori) — l'esperienza diretta, non mediata e non verbale, che segue il crollo della mente discorsiva.
+- [Scuola *Rinzai*](https://en.wikipedia.org/wiki/Rinzai_school) — la tradizione Zen che fa del koan il cuore della pratica.
+- [Zhaozhou Congshen (Jōshū)](https://en.wikipedia.org/wiki/Zhaozhou_Congshen) — il maestro del "Mu".
+- [*Keisaku* (警策)](https://en.wikipedia.org/wiki/Keisaku) — il "bastone del risveglio" con cui il maestro richiama l'allievo.
+- [*The Gateless Barrier* (Mumonkan, 無門関)](https://en.wikipedia.org/wiki/The_Gateless_Barrier) — la raccolta classica di koan che si apre proprio con il "Mu" di Jōshū.
+- [*Soṇa Sutta* (AN 6.55)](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html) — l'episodio del monaco Soṇa e delle corde del liuto: l'equilibrio della pratica tra tensione e rilassatezza, parallelo della temperatura di campionamento.
 - [*Zen*](https://en.wikipedia.org/wiki/Zen) — voce introduttiva alla scuola e alla sua pratica.
 - [*Minimalismo*](https://en.wikipedia.org/wiki/Minimalism) — l'eliminazione dell'inutile, radice estetica del *Kanso*.
 
@@ -56,6 +63,13 @@ Come il resto del libro, è un elenco in crescita: si aggiorna man mano che nuov
 - Microsoft, [*AI Agent Design Patterns*](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) — architetture agentiche non lineari, routing e fallback (*Fukinsei*).
 - Qdrant, [*Vector Search Resource Optimization*](https://qdrant.tech/articles/vector-search-resource-optimization/) — tuning dell'indice e dei parametri HNSW (*Shibui*).
 - Prompt Engineering Guide, [*Chain of Thought*](https://www.promptingguide.ai/techniques/cot) e [*Tree of Thought*](https://www.promptingguide.ai/techniques/tot) — guidare e mantenere focalizzato il ragionamento del modello (*Zanshin*).
+- Parshin Shojaee et al. (Apple), [*The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity*](https://arxiv.org/abs/2506.06941) — il crollo dei modelli di reasoning sulla Torre di Hanoi al crescere della complessità.
+- Iman Mirzadeh et al. (Apple), [*GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models*](https://arxiv.org/abs/2410.05229) — la fragilità del ragionamento matematico degli LLM davanti a premesse perturbate.
+- Xingyu Chen et al., [*Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs*](https://arxiv.org/abs/2412.21187) — la misurazione sistematica dell'overthinking nei modelli di reasoning.
+- Yang Sui et al., [*Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models*](https://arxiv.org/abs/2503.16419) — la survey sull'overthinking e sul ragionamento efficiente.
+- [*Softmax function*](https://en.wikipedia.org/wiki/Softmax_function) — la funzione che trasforma i logits in probabilità, e il ruolo della temperatura nel modularla.
+- [*Transformer*](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) — l'architettura autoregressiva alla base degli LLM: il mandato di generare sempre il token successivo.
+- [*Reinforcement Learning*](https://en.wikipedia.org/wiki/Reinforcement_learning) e [*RLHF*](https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback) — l'addestramento per rinforzo dietro le catene di pensiero e l'allineamento dei modelli.
 
 ## Letture per capitolo
 
@@ -65,7 +79,7 @@ Un rimando rapido alle fonti principali, capitolo per capitolo.
 - **Parte II — La Sostanza · Vector Embedding** — *Shunyata*, *Namarupa*, *Karma*, *Non attaccamento* e *Koan*; *Cosine Similarity*, *Okapi BM25*, *K-Nearest Neighbors* e *Backpropagation*.
 - **Parte III — Il Mondo · Context Engineering** — Pirsig, *Lo Zen e l'arte della manutenzione della motocicletta*; Weaviate, *The Context Engineering Guide* e *Advanced RAG Techniques*; *AI-Powered Search* (Manning); Anthropic, *Effective Context Engineering* e *MCP*; Gao et al., *RAG: A Survey*; le fonti su *context rot* e *context poisoning* (Redis, Elastic); le tecniche di pre-retrieval (Haystack, Elastic) e di retrieval optimization (Qdrant, Microsoft); *Chain of Thought* e *Tree of Thought*; IBM, *AI Agent Memory* e *AI Guardrails*.
 - **Parte IV — L'Incontro · Dialogare con i LLM** — Suzuki, *Mente Zen, mente di principiante*; *Shoshin* e *Maya* (Buddhistdoor); *The Matrix*; Andy Clark, *Whatever Next?*; DataCamp, *How Does LLM Memory Work?*
-- **Parte V — Il Limite · Koan e Allucinazioni** — *(in scrittura)*
+- **Parte V — Il Limite · Koan e Allucinazioni** — *Koan*, *Satori*, *Keisaku* e la scuola *Rinzai*; *Mu*, Jōshū e il *Mumonkan*; il *Soṇa Sutta* e le corde del liuto; *Maya*; Shojaee et al., *The Illusion of Thinking*; Mirzadeh et al., *GSM-Symbolic*; Chen et al., *Do NOT Think That Much*; Sui et al., *Stop Overthinking*; l'architettura *Transformer*, il *Reinforcement Learning* e l'*RLHF*; la *Softmax function* e la temperatura di campionamento.
 
 ## Versioni in inglese degli articoli
 
