@@ -1,5 +1,6 @@
 # Summary
 
+[Copertina](./copertina.md)
 [Prefazione](./prefazione.md)
 
 # Parte I — La Nascita
