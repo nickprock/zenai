@@ -10,6 +10,8 @@ Non è un libro di misticismo applicato all'informatica, né un tentativo di spi
 
 Ogni capitolo è nato come articolo a sé, pensato per essere letto anche isolatamente. Raccolti insieme, però, seguono un arco preciso: partono da come un modello nasce (l'addestramento, la backpropagation), passano per cosa un modello *è* nella sua unità più piccola (l'embedding), per l'ambiente in cui opera (il context engineering), per il modo in cui dialoga con noi (la mente vuota di ogni sessione), fino ad arrivare al punto dove il parallelismo si rompe: il limite oltre il quale nessuna macchina, per quanto sofisticata, può davvero attraversare.
 
+Ancora una precisazione onesta: ho usato l'intelligenza artificiale per scrivere un libro sull'intelligenza artificiale. Ma solo come strumento. Tutto ciò che leggerete nasce da mie letture, appunti e riflessioni accumulate nel tempo; l'AI mi ha affiancato nella stesura e nell'editing, aiutandomi a comporre il materiale e a lavorare più in fretta. La mano che sceglie, collega e si assume gli errori resta la mia.
+
 Questo libro è un progetto in corso, non un'opera conclusa. Nuovi capitoli si aggiungeranno nel tempo, e la struttura stessa potrà cambiare man mano che il parallelismo tra Zen e AI si affina — o, altrettanto onestamente, man mano che ne scopro i limiti.
 
 Buona lettura, e buon dialogo con la vostra prossima sessione vuota.

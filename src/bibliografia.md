@@ -11,7 +11,7 @@ Come il resto del libro, è un elenco in crescita: si aggiorna man mano che nuov
 - Robert M. Pirsig, [*Lo Zen e l'arte della manutenzione della motocicletta* (*Zen and the Art of Motorcycle Maintenance*)](https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance) (1974) — il titolo che, riprendendo Herrigel, ha reso quella formula un modello: è da qui che arriva anche a questo libro. Da Pirsig vengono inoltre la distinzione tra visione *Romantica* e *Classica* e il concetto di **Qualità**, ossatura del capitolo *Context Engineering*.
 - Tiziano Terzani, [*Un altro giro di giostra* (*One More Ride on the Merry-go-round*)](https://anextraordinaryandordinarylifeblog.wordpress.com/2018/06/18/books-that-change-your-life-one-more-ride-on-the-merry-go-round-by-tiziano-terzani/).
 - Tiziano Terzani, [*Un indovino mi disse* (*A Fortune-Teller Told Me*)](https://www.ibs.it/fortune-teller-told-me-ebook-inglese-tiziano-terzani/e/9780307565730).
-- Gianluca Gotto, [*Profondo come il mare, leggero come il cielo*](https://www.amazon.it/Profondo-leggero-viaggio-trovare-serenit%C3%A0/dp/8804745444).
+- Gianluca Gotto, [*Profondo come il mare, leggero come il cielo*](https://www.amazon.it/Profondo-leggero-viaggio-trovare-serenit%C3%A0/dp/8804745444) — la *via di mezzo* tra rigidità e dispersione, parallelo della temperatura di campionamento nel capitolo *Koan e Allucinazioni*.
 - Nyogen Senzaki, [*101 Zen Stories*](https://books.google.it/books/about/101_Zen_Stories.html?id=QF9zzgEACAAJ) — raccolta di storie e koan Zen.
 - Simone Pieranni, [*Il prompt di Confucio*](https://not.neroeditions.com/il-prompt-di-confucio/) — ponte tra pensiero orientale e prompting degli LLM.
 - Lana e Lilly Wachowski, [*The Matrix*](https://en.wikipedia.org/wiki/The_Matrix) (1999) — il *velo di Maya* e il cervello come "macchina di predizione" richiamati nel capitolo sul dialogo con i LLM.
@@ -29,7 +29,9 @@ Come il resto del libro, è un elenco in crescita: si aggiorna man mano che nuov
 - [Zhaozhou Congshen (Jōshū)](https://en.wikipedia.org/wiki/Zhaozhou_Congshen) — il maestro del "Mu".
 - [*Keisaku* (警策)](https://en.wikipedia.org/wiki/Keisaku) — il "bastone del risveglio" con cui il maestro richiama l'allievo.
 - [*The Gateless Barrier* (Mumonkan, 無門関)](https://en.wikipedia.org/wiki/The_Gateless_Barrier) — la raccolta classica di koan che si apre proprio con il "Mu" di Jōshū.
-- [*Soṇa Sutta* (AN 6.55)](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html) — l'episodio del monaco Soṇa e delle corde del liuto: l'equilibrio della pratica tra tensione e rilassatezza, parallelo della temperatura di campionamento.
+- [Hakuin Ekaku (白隠慧鶴)](https://en.wikipedia.org/wiki/Hakuin_Ekaku) — il maestro che nel XVIII secolo formulò il koan del *Sekishu*, "il suono di una sola mano".
+- [Sutra della Piattaforma (Platform Sutra)](https://en.wikipedia.org/wiki/Platform_Sutra) — il testo del Sesto Patriarca da cui proviene il koan del "volto originale".
+- [Huineng (慧能)](https://en.wikipedia.org/wiki/Huineng) — il Sesto Patriarca del Chan/Zen, all'origine del koan del "volto originale".
 - [*Zen*](https://en.wikipedia.org/wiki/Zen) — voce introduttiva alla scuola e alla sua pratica.
 - [*Minimalismo*](https://en.wikipedia.org/wiki/Minimalism) — l'eliminazione dell'inutile, radice estetica del *Kanso*.
 
@@ -38,6 +40,9 @@ Come il resto del libro, è un elenco in crescita: si aggiorna man mano che nuov
 - Weaviate, [*The Context Engineering Guide*](https://weaviate.io/ebooks/the-context-engineering-guide).
 - Weaviate, [*Advanced RAG Techniques*](https://weaviate.io/ebooks/advanced-rag-techniques).
 - Trey Grainger, Doug Turnbull, Max Irwin, [*AI-Powered Search*](https://www.manning.com/books/ai-powered-search) (Manning).
+- IBM, [*What Is a Reasoning Model?*](https://www.ibm.com/think/topics/reasoning-model) — la definizione della famiglia di modelli (o1, DeepSeek-R1) al centro del capitolo *Koan e Allucinazioni*.
+- Specy, [*Being a Psychologist to Your Overthinking LLM*](https://specy.app/blog/posts/being-a-psychologist-to-your-overthinking-llm) — il fenomeno dell'*overthinking* nei modelli di reasoning.
+- IBM, [*What Is LLM Temperature?*](https://www.ibm.com/think/topics/llm-temperature) — l'iperparametro che regola la "tensione" tra determinismo e creatività nel campionamento.
 - DataCamp, [*How Does LLM Memory Work?*](https://www.datacamp.com/blog/how-does-llm-memory-work) — le tecniche di "ingegneria della memoria" dietro l'illusione di continuità in chat.
 - Andy Clark, [*Whatever Next? Predictive Brains, Situated Agents, and the Future of Cognitive Science*](https://pubmed.ncbi.nlm.nih.gov/23663408/), *Behavioral and Brain Sciences* (2013) — il cervello come *macchina di predizione controllata*.
 - Anil Seth, [*Your Brain Hallucinates Your Conscious Reality*](https://www.youtube.com/watch?v=lyu7v7nWzfo) (TED Talk) — le neuroscienze della percezione come allucinazione controllata.
@@ -79,14 +84,17 @@ Un rimando rapido alle fonti principali, capitolo per capitolo.
 - **Parte II — La Sostanza · Vector Embedding** — *Shunyata*, *Namarupa*, *Karma*, *Non attaccamento* e *Koan*; *Cosine Similarity*, *Okapi BM25*, *K-Nearest Neighbors* e *Backpropagation*.
 - **Parte III — Il Mondo · Context Engineering** — Pirsig, *Lo Zen e l'arte della manutenzione della motocicletta*; Weaviate, *The Context Engineering Guide* e *Advanced RAG Techniques*; *AI-Powered Search* (Manning); Anthropic, *Effective Context Engineering* e *MCP*; Gao et al., *RAG: A Survey*; le fonti su *context rot* e *context poisoning* (Redis, Elastic); le tecniche di pre-retrieval (Haystack, Elastic) e di retrieval optimization (Qdrant, Microsoft); *Chain of Thought* e *Tree of Thought*; IBM, *AI Agent Memory* e *AI Guardrails*.
 - **Parte IV — L'Incontro · Dialogare con i LLM** — Suzuki, *Mente Zen, mente di principiante*; *Shoshin* e *Maya* (Buddhistdoor); *The Matrix*; Andy Clark, *Whatever Next?*; DataCamp, *How Does LLM Memory Work?*
-- **Parte V — Il Limite · Koan e Allucinazioni** — *Koan*, *Satori*, *Keisaku* e la scuola *Rinzai*; *Mu*, Jōshū e il *Mumonkan*; il *Soṇa Sutta* e le corde del liuto; *Maya*; Shojaee et al., *The Illusion of Thinking*; Mirzadeh et al., *GSM-Symbolic*; Chen et al., *Do NOT Think That Much*; Sui et al., *Stop Overthinking*; l'architettura *Transformer*, il *Reinforcement Learning* e l'*RLHF*; la *Softmax function* e la temperatura di campionamento.
+- **Parte V — Il Limite · Koan e Allucinazioni** — *Koan*, *Satori*, *Keisaku* e la scuola *Rinzai*; *Mu*, Jōshū e il *Mumonkan*; Hakuin e il *Sekishu*; Huineng e il *Sutra della Piattaforma*; Gotto, *Profondo come il mare, leggero come il cielo* e la *via di mezzo*; *Maya*; IBM, *What Is a Reasoning Model?*; Specy, *Being a Psychologist to Your Overthinking LLM*; Shojaee et al., *The Illusion of Thinking*; Mirzadeh et al., *GSM-Symbolic*; Chen et al., *Do NOT Think That Much*; Sui et al., *Stop Overthinking*; l'architettura *Transformer*, il *Reinforcement Learning* e l'*RLHF*; la *Softmax function* e la temperatura di campionamento (IBM, *What Is LLM Temperature?*).
 
 ## Versioni in inglese degli articoli
 
 - [Zen and the Art of Vector Embedding](https://medium.com/@nickprock/zen-and-the-art-of-vector-embedding-f249606812f9)
 - [Zen and the Art of Context Engineering](https://medium.com/@nickprock/zen-and-the-art-of-context-engineering-22448b8cd247)
 - [Zen and the Art of Dialoguing with LLMs: The Secret of Shoshin](https://medium.com/@nickprock/zen-and-the-art-of-dialoguing-with-llms-the-secret-of-shoshin-1e47a890e60b)
+- [Zen and the Art of the Koan and Hallucinations](https://medium.com/@nickprock/zen-and-the-art-of-the-koan-and-hallucinations-b422f475c4db)
 
 ---
+
+*Un ringraziamento a parte va al [Pointer Podcast](https://pointerpodcast.it/): non è citato esplicitamente in nessun capitolo, ma molti degli spunti e degli articoli scientifici suggeriti nel libro sono nati ascoltandolo.*
 
 *Se noti una fonte mancante o un'attribuzione da correggere, i contributi sono benvenuti: apri una issue o lascia un commento.*

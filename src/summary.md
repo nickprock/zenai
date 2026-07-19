@@ -27,3 +27,4 @@
 
 [Glossario](./glossario.md)
 [Bibliografia](./bibliografia.md)
+[Changelog](./changelog.md)

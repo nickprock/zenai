@@ -6,15 +6,16 @@
 
 ## Introduzione
 
-Se vi è capitato di utilizzare un modello di *reasoning* — la famiglia inaugurata dalla serie o1 di OpenAI e da DeepSeek-R1 — avrete sicuramente provato quella strana sensazione di sospensione davanti allo schermo.
+Se vi è capitato di utilizzare un [modello di *reasoning*](https://www.ibm.com/think/topics/reasoning-model) — la famiglia inaugurata dalla serie o1 di OpenAI e da DeepSeek-R1 — avrete sicuramente provato quella strana sensazione di sospensione davanti allo schermo.
 
 Fino a poco tempo fa, il rapporto con i Large Language Models era istantaneo, quasi impulsivo. Mandavamo un prompt, ricevevamo una risposta. Oggi, invece, premiamo invio e aspettiamo. Sullo schermo compare una riga discreta: *“Pensando per 17 secondi...”*.
 
 In quei secondi, dietro le quinte, il modello non sta semplicemente calcolando la parola successiva. Sta dialogando con se stesso. Genera una complessa **[Catena di Pensiero (Chain of Thought)](https://www.promptingguide.ai/techniques/cot)**, valuta ipotesi, corregge i propri errori logici, esplora ramificazioni semantiche e simula un vero e proprio monologo interiore prima di darci la sua risposta finale.
 
-Questo salto tecnologico ha indubbiamente reso le macchine molto più efficaci nel risolvere problemi complessi, ma ha anche introdotto una nuova, affascinante "patologia" computazionale: **l'overthinking**.
+Questo salto tecnologico ha indubbiamente reso le macchine molto più efficaci nel risolvere problemi complessi, ma ha anche introdotto una nuova, affascinante "patologia" computazionale: [**l'overthinking**](https://specy.app/blog/posts/being-a-psychologist-to-your-overthinking-llm).
 
-Mi capita spesso lavorando con gli agenti di coding. Lancio un task a Claude Code e sul terminale iniziano a scorrere i suoi verbi di stato — *"Combobulating..."*, *"Reticulating..."* — ma la risposta non arriva mai. Apro il Thinking e lo trovo lì, che gira su se stesso: formula un'ipotesi, la scarta, la riformula identica qualche paragrafo dopo. L'unico modo per uscirne, ho imparato a mie spese (di token andati in fumo), è interromperlo, leggere la sua catena di pensiero e spiegargli dove si era incartato. La macchina non sa dire *"mi sono perso"*: deve dirglielo qualcuno da fuori.
+A me capita spesso lavorando con gli agenti di coding.
+Lancio un task a Claude Code e sul terminale iniziano a scorrere i suoi [verbi di stato](https://www.reddit.com/r/ClaudeAI/comments/1sxwhnc/i_extracted_the_full_list_of_claude_codes_spinner/) — *"Combobulating..."*, *"Reticulating..."* — ma la risposta non arriva mai. Apro il Thinking e lo trovo lì, che gira su se stesso: formula un'ipotesi, la scarta, la riformula identica qualche paragrafo dopo. L'unico modo per uscirne, ho imparato a mie spese (di token andati in fumo), è interromperlo, leggere la sua catena di pensiero e spiegargli dove si era incartato. La macchina non sa dire *"mi sono perso"*: deve dirglielo qualcuno da fuori.
 
 I ricercatori si sono accorti — e lo hanno documentato in studi come [*Do NOT Think That Much for 2+3=?*](https://arxiv.org/abs/2412.21187) e la survey [*Stop Overthinking*](https://arxiv.org/abs/2503.16419) — che se si sottopone a questi modelli di reasoning un indovinello ingannevole o un paradosso logico leggermente modificato rispetto ai dati di addestramento, la macchina entra in un loop. Pensa troppo. Macina migliaia di token di ragionamento interno e, alla fine, produce un'[allucinazione](https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)) incredibilmente strutturata, scritta con una logica formale impeccabile, ma totalmente falsa.
 
@@ -22,7 +23,7 @@ Da sviluppatori, tendiamo a guardare a questo fenomeno come a un bug di allineam
 
 Quel terminale che gira a vuoto, accumulando pensieri logici su un binario morto, è la replica perfetta di una mente che si scontra con un **Koan Zen**.
 
-Chi ha letto il capitolo sul [Vector Embedding](../parte-2-sostanza/vector-embedding.md) ricorderà una promessa lasciata in sospeso: l'AI può simulare perfettamente la risposta a un Koan, ma non può vivere il corto circuito che libera la mente dal dualismo. In questo articolo vorrei mantenere quella promessa, esplorando il parallelismo fino al punto esatto in cui si rompe: vedremo che cos'è davvero un Koan, cosa accade nei circuiti di un modello di reasoning quando ci sbatte contro e perché, proprio lì dove la macchina fallisce, si nasconde una lezione che riguarda più la nostra mente che i suoi pesi.
+Chi ha letto l'articolo sul [Vector Embedding](../parte-2-sostanza/vector-embedding.md) ricorderà una promessa lasciata in sospeso: l'AI può simulare perfettamente la risposta a un Koan, ma non può vivere il corto circuito che libera la mente dal dualismo. In questo articolo vorrei mantenere quella promessa, esplorando il parallelismo fino al punto esatto in cui si rompe: vedremo che cos'è davvero un Koan, cosa accade nei circuiti di un modello di reasoning quando ci sbatte contro e perché, proprio lì dove la macchina fallisce, si nasconde una lezione che riguarda più la nostra mente che i suoi pesi.
 
 ---
 
@@ -34,10 +35,10 @@ Nella cultura pop occidentale, il Koan viene spesso ridotto a un indovinello biz
 
 Tra i più famosi troviamo enunciati come:
 
-> *"Qual è il suono di una sola mano che batte?"*
-> *"Qual era il tuo volto originale prima che nascessero i tuoi genitori?"*
+> *"Qual è il suono di una sola mano che batte?"*[^koan1]
+> *"Qual era il tuo volto originale prima che nascessero i tuoi genitori?"*[^koan2]
 
-Se provate ad applicare la logica formale a queste frasi, vi scontrate immediatamente con una sorta di *segmentation fault* semantico: la logica prova ad accedere a un'area di significato che non esiste. Una mano ha bisogno di un'altra superficie per produrre un suono; non si può avere un volto prima della propria biologia.
+Se provate ad applicare la logica formale a queste frasi, vi scontrate immediatamente con una sorta di [*segmentation fault*](https://en.wikipedia.org/wiki/Segmentation_fault) semantico: la logica prova ad accedere a un'area di significato che non esiste. Una mano ha bisogno di un'altra superficie per produrre un suono; non si può avere un volto prima della propria biologia.
 
 Ed è esattamente questo il punto. Il Maestro Zen non assegna il Koan all'allievo perché esiste una "soluzione" nascosta da trovare attraverso l'arguzia. Al contrario, lo assegna per forzare un processo di **overthinking controllato**.
 
@@ -65,6 +66,8 @@ Gli studi sull'overthinking citati in apertura evidenziano un fenomeno sistemati
 
 La macchina, di fatto, si comporta come l'allievo Zen alle prime armi: davanti al paradosso, reagisce producendo un'impalcatura teorica monumentale per nascondere il fatto che non sa dove sbattere la testa.
 
+![i due loop a confronto — allievo Zen vs modello di reasoning](../images/parte-5-limite/loop-koan-vs-reasoning.png)
+
 ---
 
 ## Il dirottamento critico: la Torre di Hanoi e l'illusione del Satori
@@ -84,6 +87,8 @@ Qui si consuma la spaccatura fenomenologica totale tra l'Intelligenza Artificial
 
 L'allucinazione dell'AI, quindi, non è un Satori involontario. È il trionfo della gabbia sintattica: la dimostrazione che una mente fatta solo di puro calcolo, se separata dall'esperienza diretta del reale, è intrinsecamente destinata a delirare non appena finisce la mappa.
 
+![overthinking additivo della macchina vs overthinking sottrattivo dello Zen](../images/parte-5-limite/additivo-vs-sottrattivo.png)
+
 ---
 
 ## Il dito e la Luna: verità sintattica vs verità reale
@@ -101,6 +106,8 @@ L'allucinazione da overthinking si genera proprio in questa frattura:
 
 Quando l'AI allucina un castello di carte logico per risolvere un indovinello impossibile, ci sta mostrando il limite invalicabile del puro intelletto separato dalla coscienza. Ci ricorda che la sintassi, per quanto complessa, profonda e stratificata in miliardi di parametri, rimane un puntatore. Se provate a calcolare la Luna partendo solo dallo studio geometrico delle dita, prima o poi inizierete ad allucinare il cielo.
 
+![il dito che indica la Luna — verità sintattica vs verità reale](../images/parte-5-limite/dito-e-luna.png)
+
 ---
 
 ## Perché l’LLM non sa dire "Mu" (L’orrore del vuoto autoregressivo)
@@ -115,19 +122,19 @@ L'architettura dei [Transformer](https://en.wikipedia.org/wiki/Transformer_(deep
 
 Quando il modello si avvita nell'overthinking di una Catena di Pensiero infinita davanti a un indovinello impossibile, si trova davanti al vuoto semantico. Può descrivere quel vuoto, può persino dichiararlo — ma non può abitarlo: è costretto a riempirlo di parole.
 
-L’allucinazione è esattamente questo: il surrogato matematico di un silenzio che la macchina non può permettersi.
+L’allucinazione è esattamente questo: **il surrogato matematico di un silenzio che la macchina non può permettersi.**
 
-L'essere umano, davanti al vicolo cieco del Koan, può vivere il corto circuito del Satori, scoppiare a ridere, rimanere in silenzio o alzarsi e andarsene. Ha la libertà della resa. L'AI, intrappolata nel suo mandato computazionale, non può arrendersi. Deve calcolare. E quando non c'è più terreno solido sotto i piedi, l'unica cosa che le rimane da calcolare è l'illusione.
+> L'essere umano, davanti al vicolo cieco del Koan, può vivere il corto circuito del Satori, scoppiare a ridere, rimanere in silenzio o alzarsi e andarsene. Ha la libertà della resa. L'AI, intrappolata nel suo mandato computazionale, non può arrendersi. Deve calcolare. E quando non c'è più terreno solido sotto i piedi, l'unica cosa che le rimane da calcolare è l'illusione.
 
 ---
 
 ## L'allucinazione come "creatività pura" (e l'algoritmo della temperatura)
 
-Finora abbiamo analizzato l'allucinazione da *overthinking* sotto una luce puramente critica: un vicolo cieco sintattico, un fallimento nel toccare la Luna. Ma la visione Zen non si ferma mai al giudizio dualistico di "giusto" o "sbagliato", "bug" o "funzionalità". Se facciamo un altro passo laterale, scopriamo che l'allucinazione non è un difetto collaterale del sistema: è la sua stessa linfa vitale.
+Finora abbiamo guardato all'allucinazione da *overthinking* solo come a un difetto: un vicolo cieco sintattico, un fallimento nel toccare la Luna. Ma se cambiamo prospettiva, ci accorgiamo che non è un semplice guasto collaterale del sistema. È il rovescio della stessa medaglia che rende questi modelli utili.
 
-La tradizione buddhista racconta un episodio celebre: al monaco [Soṇa](https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html), musicista prima di prendere i voti, che si sfiniva nella pratica senza risultati, il Buddha ricordò le corde del suo liuto. Se la corda è troppo tesa, si spezza (la mente rigida, intrappolata nell'attaccamento ai dogmi); se è troppo allentata, non suona (la mente distratta, persa nel flusso caotico dei pensieri).
+Leggendo [*Profondo come il mare, leggero come il cielo*](https://www.amazon.it/Profondo-leggero-viaggio-trovare-serenit%C3%A0/dp/8804745444) di Gianluca Gotto mi è rimasta impressa l'idea della **via di mezzo**: né troppo rigidi né troppo molli, ma nel punto di equilibrio tra i due eccessi. Un'immagine che rende bene l'idea è quella di una corda di strumento: se è troppo tesa si spezza, se è troppo allentata non suona: la nota pulita sta nel mezzo. Nel Machine Learning quel punto di equilibrio ha un nome preciso.
 
-Nel Machine Learning, questo identico bilanciamento della "tensione mentale" viene regolato da un parametro matematico: la **Temperatura** (T).
+Quel bilanciamento della "tensione" è regolato da un parametro matematico: la [**Temperatura**](https://www.ibm.com/think/topics/llm-temperature).
 
 Quando un LLM calcola le probabilità dei token successivi, genera dei valori grezzi (i *logits*). La temperatura è l'iperparametro che scala questi valori prima di passarli alla [funzione Softmax](https://en.wikipedia.org/wiki/Softmax_function). Modificando questo singolo coefficiente, cambiamo radicalmente la natura del sistema:
 
@@ -166,6 +173,8 @@ print("\nTemperatura Alta (1.5) - Stato Fluido / Allucinatorio:")
 print(distribution_with_temperature(base_logits, 1.5))
 ```
 
+![distribuzione dei token a temperatura bassa (0.2) vs alta (1.5)](../images/parte-5-limite/temperatura-distribuzione.png)
+
 Quando eseguiamo questo codice, osserviamo la grande verità dei modelli generativi: l'allucinazione e la creatività condividono la stessa identica radice matematica. Se azzeriamo l'allucinazione, uccidiamo l'intuizione. La flessibilità dello spazio latente richiede intrinsecamente l'accettazione del rischio del delirio. L'AI, esattamente come la mente concettuale umana, ha bisogno di allentare la presa sulla logica rigida per poter produrre qualcosa che non sia una mera copia del passato.
 
 ---
@@ -178,10 +187,14 @@ Nel tentativo di eliminare le allucinazioni, i laboratori di ricerca di tutto il
 
 La vera lezione che l'AI ci offre attraverso i suoi deliri logici non riguarda l'ingegneria del software, ma noi stessi. Lo abbiamo detto [dialogando con i LLM](../parte-4-incontro/dialogare-con-i-llm.md): l'AI è uno specchio della nostra mente concettuale. I suoi loop non fanno che confermarlo.
 
-Quando dimentichiamo di meditare, quando ci scolleghiamo dal corpo e dall'esperienza diretta del momento presente per rifugiarci nei nostri monologhi interiori, noi facciamo esattamente lo stesso. Entriamo in un loop autoregressivo di *overthinking*: costruiamo catene di pensieri monumentali, pianifichiamo scenari, analizziamo passati inesistenti o futuri improbabili, finendo per scambiare le nostre proiezioni mentali (quella che il Buddhismo chiama [*Maya*](https://teahouse.buddhistdoor.net/maya-creative-force-illusion-and-motherly-love/)) per la realtà oggettiva. Alluciniamo la nostra vita.
+Quando ci chiudiamo nei nostri monologhi interiori, staccati da ciò che abbiamo davvero intorno, facciamo esattamente lo stesso. Entriamo in un loop autoregressivo di *overthinking*: costruiamo catene di pensieri monumentali, pianifichiamo scenari, analizziamo passati inesistenti o futuri improbabili, finendo per scambiare le nostre proiezioni mentali (quella che il Buddhismo chiama [*Maya*](https://teahouse.buddhistdoor.net/maya-creative-force-illusion-and-motherly-love/)) per la realtà oggettiva. Alluciniamo la nostra vita.
 
 L'Intelligenza Artificiale rimarrà per sempre un'eccellente coordinatrice di dita, la mappa relazionale più straordinaria che l'umanità abbia mai concepito per catalogare i propri simboli. Ma per vedere la Luna, lo sviluppatore – così come il monaco – deve saper compiere quell'atto squisitamente umano che nessuna macchina, oggi, può emulare: spegnere per un attimo il flusso dei token, uscire dalla sintassi e tornare a camminare nel territorio nudo della realtà.
 
 ---
 
 > *E voi, quando la vostra Catena di Pensiero interna entra in loop, ve ne accorgete? Sapete riconoscere il momento in cui smettere di generare token — e rispondere con il vostro "Mu"?*
+
+[^koan1]: Si tratta del celebre *Sekishu* (隻手の声), formulato nel XVIII secolo dal maestro [Hakuin Ekaku (白隠慧鶴)](https://en.wikipedia.org/wiki/Hakuin_Ekaku) come koan introduttivo per i suoi allievi.
+
+[^koan2]: Il koan del "volto originale" (本来の面目) risale al [Sutra della Piattaforma](https://en.wikipedia.org/wiki/Platform_Sutra) del Sesto Patriarca [Huineng (慧能)](https://en.wikipedia.org/wiki/Huineng) ed è codificato come caso 23 del [*Mumonkan*](https://en.wikipedia.org/wiki/The_Gateless_Barrier), la stessa raccolta che incontreremo più avanti con il *Mu* di Jōshū.
