@@ -25,7 +25,7 @@ Non sono un esperto di filosofia orientale, solo un professionista dell'AI con u
 4. [Lo Zen e l'arte di dialogare con i LLM](./src/parte-4-incontro/dialogare-con-i-llm.md)
 
 **Parte V — Il Limite**
-5. Lo Zen e l'arte del Koan e delle Allucinazioni *(in scrittura)*
+5. [Lo Zen e l'arte del Koan e delle Allucinazioni](./src/parte-5-limite/koan-allucinazioni.md)
 
 **Appendice**
 - Glossario dei principi Zen applicati al Context Engineering

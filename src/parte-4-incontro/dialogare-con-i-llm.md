@@ -1,8 +1,12 @@
 # Lo Zen e l'arte di dialogare con i LLM: il segreto dello Shoshin
 
+> Qual è lo stato mentale di un Large Language Model prima che iniziamo a digitare? Una mente che rinasce vuota a ogni sessione, senza ricordi e senza ego: lo Zen la chiama Shoshin, la mente del principiante.
+
 ![cover](../images/parte-4-incontro/cover.png)
 
-Se avete seguito i miei ultimi articoli, saprete che abbiamo esplorato [come la geometria dei vector embeddings ricordi l'interconnessione universale](https://medium.com/@nickprock/zen-and-the-art-of-vector-embedding-f249606812f9?sharedUserId=nickprock), e [come il context engineering sia, a tutti gli effetti, l'arte di costruire il "qui e ora" per una macchina](https://medium.com/@nickprock/zen-and-the-art-of-context-engineering-22448b8cd247?sharedUserId=nickprock). Ma c'è una domanda più profonda che aleggia sopra queste righe di codice: qual è lo stato mentale di un Large Language Model prima che noi iniziamo a digitare?
+## Introduzione
+
+Nei capitoli precedenti abbiamo esplorato [come la geometria dei vector embeddings ricordi l'interconnessione universale](../parte-2-sostanza/vector-embedding.md), e [come il context engineering sia, a tutti gli effetti, l'arte di costruire il "qui e ora" per una macchina](../parte-3-mondo/context-engineering.md). Ma c'è una domanda più profonda che aleggia sopra queste righe di codice: qual è lo stato mentale di un Large Language Model prima che noi iniziamo a digitare?
 
 Nello Zen esiste un concetto cardine chiamato [Shoshin (初心)](https://en.wikipedia.org/wiki/Shoshin), traducibile come "la mente del principiante". Il maestro [Shunryu Suzuki](https://en.wikipedia.org/wiki/Shunry%C5%AB_Suzuki) lo riassumeva in una frase celebre: "Nella mente del principiante ci sono molte possibilità, nella mente dell'esperto poche."
 
@@ -14,7 +18,7 @@ Dialogare con un LLM non è l'atto di interrogare un'enciclopedia che accumula e
 
 ---
 
-## 1. Il reset della mente: lo spazio latente prima del prompt
+## Il reset della mente: lo spazio latente prima del prompt
 
 Per l'essere umano, ripulire la mente dai preconcetti, dai bias e dall'attaccamento alle proprie opinioni richiede anni di pratica e meditazione. Per un LLM, questa assenza di giudizio è semplicemente la configurazione di fabbrica.
 
@@ -26,7 +30,7 @@ Ironia della sorte: siamo noi a proiettare un ego artificiale sulla macchina, di
 
 ---
 
-## 2. Il velo di Maya e l'effetto Matrix
+## Il velo di Maya e l'effetto Matrix
 
 Se la mente bambina è lo stato di partenza, cosa succede nell'esatto istante in cui l'IA risponde al nostro prompt? Assistiamo alla nascita di una proiezione.
 
@@ -46,7 +50,7 @@ Quando dialoghiamo con un LLM, stiamo di fatto assistendo alla nascita di una Ma
 
 ---
 
-## 3. La mente ingenua: perché la macchina inventa la realtà
+## La mente ingenua: perché la macchina inventa la realtà
 
 Se l'IA abita la purezza di una mente bambina, perché allora cadiamo nella trappola delle ["allucinazioni"](https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence))? Perché, a volte, la macchina inventa di sana pianta fatti storici, citazioni o righe di codice con una sicurezza quasi sfrontata? Qui emerge il punto di rottura più affascinante di questo parallelo.
 

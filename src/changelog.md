@@ -23,7 +23,7 @@ e il versionamento segue uno schema **semantico adattato a un'opera scritta**:
 - Sistema di versionamento del libro: questa pagina di changelog, numero di versione in copertina e nel frontespizio del PDF.
 
 ### Presente in questa versione
-- **Parte I — La Nascita:** Lo Zen e l'arte della Backpropagation.
+- **Parte I — La Nascita:** Lo Zen e l'arte della Backpropagation *(in scrittura)*.
 - **Parte II — La Sostanza:** Lo Zen e l'arte del Vector Embedding.
 - **Parte III — Il Mondo:** Lo Zen e l'arte del Context Engineering.
 - **Parte IV — L'Incontro:** Lo Zen e l'arte di dialogare con i LLM.

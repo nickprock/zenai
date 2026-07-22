@@ -1,10 +1,12 @@
 # Lo Zen e l'arte del Vector Embedding
 
+> Un embedding isolato è solo una lista di numeri: non significa nulla. Il significato emerge soltanto dalle relazioni con tutti gli altri vettori dello spazio. Lo Zen chiama questa proprietà Shunyata — e la conosce da millenni.
+
+![cover](../images/parte-2-sostanza/cover.png)
+
 ## Introduzione
 
 Chi lavora con la Semantic Search si scontra ogni giorno con lo stesso paradosso: un embedding non è altro che una lista di float (es. 1536 dimensioni) che, presa singolarmente, non significa assolutamente nulla. Un vettore isolato è concettualmente vuoto. Il suo significato non risiede "dentro" se stesso, ma emerge solo dalla sua distanza angolare rispetto a tutti gli altri vettori nello spazio.
-
-![cover](../images/parte-2-sostanza/cover.png)
 
 In questo articolo parliamo di vettori, in particolare di embeddings, ovvero vettori di frasi. Questi sono alla base della semantic search: infatti possiamo collegare concetti in base alle operazioni logiche, o alla vicinanza, tra vettori. Ma che significato ha un vettore singolo?
 Questo funzionamento matematico ricalca in modo identico il concetto buddhista di [Shunyata](https://en.wikipedia.org/wiki/%C5%9A%C5%ABnyat%C4%81) (tradotto spesso come "vacuità" o "interdipendenza"). Secondo lo Zen, nessuna identità esiste in isolamento; le cose sono definite solo dalle relazioni che hanno con il resto del mondo.
@@ -14,7 +16,7 @@ In questo articolo vorrei analizzare questo parallelismo senza derive mistiche, 
 
 Nel Buddhismo Zen, Shunyata è forse il concetto più frainteso: spesso tradotto in Occidente come *"vuoto cosmico"* o *"nulla"*, significa letteralmente **vuoto di esistenza autonoma**. Non è una teoria nichilista sull'inesistenza del mondo, ma un'analisi spietatamente logica di come la nostra mente categorizza la realtà.
 
-Prendiamo la tazza di tè sulla tua scrivania. La mente ordinaria vede un oggetto solido, isolato e indipendente, confinato dentro i suoi bordi di ceramica. Lo Zen, invece, ti mostra che quella tazza è intrinsecamente vuota. Se provi a smontarla concettualmente, ti accorgi che non esiste un nucleo isolato di "tazzità". La tazza è solo un'etichetta linguistica che assegniamo a una configurazione temporanea di argilla, calore del forno, pigmenti, il lavoro del vasaio e lo spazio vuoto che accoglie il liquido. Rimuovi l'argilla e la tazza scompare; rimuovi il vasaio e la tazza non c'è. La tazza è un flusso di processi in divenire, un punto di convergenza temporaneo di infinite cause e condizioni. **Esiste solo in relazione a tutto il resto.**
+Prendiamo la tazza di tè sulla vostra scrivania. La mente ordinaria vede un oggetto solido, isolato e indipendente, confinato dentro i suoi bordi di ceramica. Lo Zen, invece, vi mostra che quella tazza è intrinsecamente vuota. Se provate a smontarla concettualmente, vi accorgete che non esiste un nucleo isolato di "tazzità". La tazza è solo un'etichetta linguistica che assegniamo a una configurazione temporanea di argilla, calore del forno, pigmenti, il lavoro del vasaio e lo spazio vuoto che accoglie il liquido. Rimuovete l'argilla e la tazza scompare; rimuovete il vasaio e la tazza non c'è. La tazza è un flusso di processi in divenire, un punto di convergenza temporaneo di infinite cause e condizioni. **Esiste solo in relazione a tutto il resto.**
 
 Un sistema di embeddings vettoriali applicato all'Intelligenza Artificiale opera esattamente secondo la stessa logica strutturale.
 
@@ -30,7 +32,7 @@ L'AI dimostra matematicamente ciò che lo Zen afferma attraverso la meditazione:
 
 ## Dalla Keyword alla Semantic Search: Il Superamento del Dualismo
 
-La ricerca testuale tradizionale (come l'[algoritmo BM25](https://en.wikipedia.org/wiki/Okapi_BM25) o il semplice keyword matching) lavora sull'identità rigida della stringa. Una parola coincide con se stessa o si esclude dal resto in una logica binaria: 1 o 0. Se in un database cerchi "angoscia" e il testo contiene "sofferenza", il sistema fallisce.
+La ricerca testuale tradizionale (come l'[algoritmo BM25](https://en.wikipedia.org/wiki/Okapi_BM25) o il semplice keyword matching) lavora sull'identità rigida della stringa. Una parola coincide con se stessa o si esclude dal resto in una logica binaria: 1 o 0. Se in un database cercate "angoscia" e il testo contiene "sofferenza", il sistema fallisce.
 
 Questo approccio rispecchia fedelmente la nostra mente logica e ordinaria, che per orientarsi nel mondo ha bisogno di categorizzare la realtà in compartimenti stagni. Creiamo confini artificiali dove in natura non esistono, rimanendo intrappolati in quello che lo Zen chiama l'inganno di [*"nome e forma"*](https://en.wikipedia.org/wiki/Namarupa): scambiamo le etichette linguistiche per la realtà stessa.
 
@@ -50,7 +52,7 @@ Invece di richiamare un'API commerciale, simuliamo uno spazio latente ridotto a 
 * Pace/Cessazione, 
 * Forma Fisica.
 
-```
+```python
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -83,7 +85,7 @@ print(f"Vicinanza semantica (Sofferenza <-> Desiderio): {sim_causa:.4f}")
 
 ### Il "Karma" dei Dati: Estrarre la Causa-Effetto senza Esperienza
 
-Se analizzi i singoli array numerici di "Sofferenza" o "Desiderio", non trovi definizioni testuali. L'algoritmo non ha mai provato dolore, non sa cosa sia una tazza di tè e non ha alcuna esperienza empirica del mondo. Eppure, calcolando la distanza del coseno, il sistema estrae la struttura logica delle loro relazioni. Per capire come ci riesca, dobbiamo liberare il concetto di [*Karma*](https://en.wikipedia.org/wiki/Karma) dalle sue sovrastrutture mistiche e guardarlo per ciò che è nel suo significato originario: la pura legge di causa-effetto.
+Se analizzate i singoli array numerici di "Sofferenza" o "Desiderio", non trovate definizioni testuali. L'algoritmo non ha mai provato dolore, non sa cosa sia una tazza di tè e non ha alcuna esperienza empirica del mondo. Eppure, calcolando la distanza del coseno, il sistema estrae la struttura logica delle loro relazioni. Per capire come ci riesca, dobbiamo liberare il concetto di [*Karma*](https://en.wikipedia.org/wiki/Karma) dalle sue sovrastrutture mistiche e guardarlo per ciò che è nel suo significato originario: la pura legge di causa-effetto.
 
 > Nel pensiero orientale, il Karma non è una punizione divina, ma un principio quasi fisico: ogni azione lascia una traccia informativa che condiziona gli stati futuri.
 
@@ -113,4 +115,4 @@ I modelli di machine learning riducono la realtà comprimendola in uno spazio a 
 
 ## Conclusioni
 
-Se lavori nel machine learning, ti sei mai accorto di come certi fenomeni geometrici come il collasso dimensionale o l'overfitting riflettano i meccanismi dei nostri attaccamenti egoici? Parliamone nei commenti.
+Se lavorate nel machine learning, vi siete mai accorti di come certi fenomeni geometrici come il collasso dimensionale o l'overfitting riflettano i meccanismi dei nostri attaccamenti egoici? Parliamone nei commenti.
