@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      MDBOOK_VERSION: "0.4.40"
+      MDBOOK_VERSION: "0.4.48"
       MDBOOK_PANDOC_VERSION: "0.11.1"
       MDBOOK_KATEX_VERSION: "0.9.4"
     steps:
