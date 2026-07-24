@@ -30,7 +30,7 @@ Questi concetti non sono legati a una singola fase della pipeline, ma attraversa
 
 **Shoshin (初心)** — *"Mente del principiante"*. Oltre al suo ruolo nella fase di pre-retrieval, è il concetto cardine del capitolo *Lo Zen e l'arte di dialogare con i LLM*: descrive lo stato di un LLM a inizio sessione, prima che qualsiasi prompt lo forzi in un ruolo o in una maschera. Attribuito a Shunryu Suzuki: *"Nella mente del principiante ci sono molte possibilità, nella mente dell'esperto poche."*
 
-**Shunyata (空)** — *"Vacuità"* o *"vuoto di esistenza autonoma"*. Concetto centrale del capitolo *Lo Zen e l'arte del Vector Embedding*: nessuna identità esiste in isolamento, ogni cosa è definita solo dalle relazioni che ha con il resto. Corrispettivo tecnico: un embedding isolato non ha significato — emerge solo dalla sua distanza rispetto agli altri vettori nello spazio.
+**Shunyata (शून्यता)** — *"Vacuità"* o *"vuoto di esistenza autonoma"*. Concetto centrale del capitolo *Lo Zen e l'arte del Vector Embedding*: nessuna identità esiste in isolamento, ogni cosa è definita solo dalle relazioni che ha con il resto. Corrispettivo tecnico: un embedding isolato non ha significato — emerge solo dalla sua distanza rispetto agli altri vettori nello spazio.
 
 **Karma** — Non inteso come destino o punizione divina, ma nel suo significato letterale di *legge di causa-effetto*: ogni azione lascia una traccia che condiziona gli stati futuri. Esplorato nel capitolo sul Vector Embedding come metafora della backpropagation: l'uso collettivo del linguaggio umano lascia un'impronta matematica nei pesi di un modello, senza che la macchina "viva" alcuna esperienza.
 

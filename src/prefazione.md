@@ -1,6 +1,6 @@
 # Prefazione
 
-C'è un momento preciso in cui smetti di "parlare" con un'intelligenza artificiale e inizi a costruire il mondo in cui vive. Questo libro nasce da quel momento, e da un anno passato a inseguire due interessi che, sulla carta, non dovrebbero avere nulla in comune: l'ingegneria dei sistemi di intelligenza artificiale, che pratico ogni giorno per lavoro, e la filosofia Zen, che ho iniziato a esplorare per curiosità personale — insieme a pratiche come lo yoga,  il pranayama e la meditazione, che consiglio di provare a chiunque cerchi di migliorare la propria routine quotidiana.
+C'è un momento preciso in cui smetti di "parlare" con un'intelligenza artificiale e inizi a costruire il mondo in cui vive. Questo libro nasce da quel momento, e da un anno passato a inseguire due interessi che, sulla carta, non dovrebbero avere nulla in comune: l'ingegneria dei sistemi di intelligenza artificiale, che pratico ogni giorno per lavoro, e la filosofia Zen, che ho iniziato a esplorare per curiosità personale — insieme a pratiche come lo yoga, il pranayama e la meditazione, che consiglio di provare a chiunque cerchi di migliorare la propria routine quotidiana.
 
 Sia chiaro fin da subito: sono un professionista dell'AI, non un maestro Zen. Tutto quello che leggerete sui concetti orientali — Shunyata, Shoshin, Kanso, Karma, Koan, ... — viene dalle letture di un semplice curioso, non da un'autorità in materia. Se troverete imprecisioni o semplificazioni nei riferimenti filosofici, sono probabilmente mie, e i commenti per correggerle sono sempre benvenuti.
 

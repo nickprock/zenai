@@ -28,14 +28,15 @@ Non sono un esperto di filosofia orientale, solo un professionista dell'AI con u
 5. [Lo Zen e l'arte del Koan e delle Allucinazioni](./src/parte-5-limite/koan-allucinazioni.md)
 
 **Appendice**
-- Glossario dei principi Zen applicati al Context Engineering
+- [Glossario dei concetti Zen del libro](./src/glossario.md)
 - [Bibliografia](./src/bibliografia.md)
+- [Changelog](./src/changelog.md)
 
 ## Licenza
 
 Questo repository usa una **doppia licenza**, a seconda del tipo di contenuto:
 
-- **Testi degli articoli** → [CC BY-ND 4.0](./LICENSE): puoi condividere e citare liberamente i contenuti, con attribuzione, ma non redistribuire versioni modificate, tradotte o parziali come opera a sé.
+- **Testi degli articoli** → [CC BY-ND 4.0](./LICENSE): potete condividere e citare liberamente i contenuti, con attribuzione, ma non redistribuire versioni modificate, tradotte o parziali come opera a sé.
 - **Snippet di codice** (es. gli esempi Python) → [MIT](./LICENSE-CODE): liberi di riuso, modifica e integrazione in altri progetti, con attribuzione minima.
 
 Per richieste specifiche (traduzioni, ripubblicazioni, adattamenti) che esulano dalla licenza, apri una issue o contattami direttamente.
