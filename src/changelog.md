@@ -16,6 +16,19 @@ e il versionamento segue uno schema **semantico adattato a un'opera scritta**:
 
 ---
 
+## [0.6.0] — 2026-07-24
+
+### Aggiunto
+- **Parte I — La Nascita:** completato e pubblicato il capitolo *Lo Zen e l'arte della Backpropagation* (il *wu-wei* come discesa del gradiente lungo la superficie dell'errore).
+
+### Presente in questa versione
+- **Parte I — La Nascita:** Lo Zen e l'arte della Backpropagation.
+- **Parte II — La Sostanza:** Lo Zen e l'arte del Vector Embedding.
+- **Parte III — Il Mondo:** Lo Zen e l'arte del Context Engineering.
+- **Parte IV — L'Incontro:** Lo Zen e l'arte di dialogare con i LLM.
+- **Parte V — Il Limite:** Lo Zen e l'arte del Koan e delle Allucinazioni.
+- Glossario e Bibliografia.
+
 ## [0.5.0] — 2026-07-19
 
 ### Aggiunto

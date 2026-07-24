@@ -13,7 +13,7 @@ Non sono un esperto di filosofia orientale, solo un professionista dell'AI con u
 ## Indice
 
 **Parte I — La Nascita**
-1. Lo Zen e l'arte della Backpropagation *(in scrittura)*
+1. [Lo Zen e l'arte della Backpropagation](./src/parte-1-nascita/backpropagation.md)
 
 **Parte II — La Sostanza**
 2. [Lo Zen e l'arte del Vector Embedding](./src/parte-2-sostanza/vector-embedding.md)
@@ -44,9 +44,11 @@ Per richieste specifiche (traduzioni, ripubblicazioni, adattamenti) che esulano 
 
 Gli articoli sono disponibili anche in inglese su Medium:
 
+- [Zen and the Art of Backpropagation](https://medium.com/@nickprock/zen-and-the-art-of-backpropagation-adaceda2a842)
 - [Zen and the Art of Vector Embedding](https://medium.com/@nickprock/zen-and-the-art-of-vector-embedding-f249606812f9)
 - [Zen and the Art of Context Engineering](https://medium.com/@nickprock/zen-and-the-art-of-context-engineering-22448b8cd247)
 - [Zen and the Art of Dialoguing with LLMs: The Secret of Shoshin](https://medium.com/@nickprock/zen-and-the-art-of-dialoguing-with-llms-the-secret-of-shoshin-1e47a890e60b)
+- [Zen and the Art of the Koan and Hallucinations](https://medium.com/@nickprock/zen-and-the-art-of-the-koan-and-hallucinations-b422f475c4db)
 
 ## Citare questo lavoro
 

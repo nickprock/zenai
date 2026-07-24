@@ -99,6 +99,7 @@ Un rimando rapido alle fonti principali, capitolo per capitolo.
 
 ## Versioni in inglese degli articoli
 
+- [Zen and the Art of Backpropagation](https://medium.com/@nickprock/zen-and-the-art-of-backpropagation-adaceda2a842)
 - [Zen and the Art of Vector Embedding](https://medium.com/@nickprock/zen-and-the-art-of-vector-embedding-f249606812f9)
 - [Zen and the Art of Context Engineering](https://medium.com/@nickprock/zen-and-the-art-of-context-engineering-22448b8cd247)
 - [Zen and the Art of Dialoguing with LLMs: The Secret of Shoshin](https://medium.com/@nickprock/zen-and-the-art-of-dialoguing-with-llms-the-secret-of-shoshin-1e47a890e60b)
