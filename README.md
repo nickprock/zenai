@@ -1,4 +1,4 @@
-# Zenai
+# Lo Zen e l'Arte dell'AI
 
 > *Un viaggio nelle analogie tra la filosofia Zen e l'ingegneria dei moderni sistemi di Intelligenza Artificiale.*
 
