@@ -34,7 +34,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            pandoc texlive-xetex texlive-fonts-recommended texlive-latex-extra texlive-lang-european
+            pandoc texlive-xetex texlive-fonts-recommended texlive-latex-recommended texlive-latex-extra texlive-lang-european lmodern
 
       - name: Cache cargo bin
         uses: actions/cache@v4
