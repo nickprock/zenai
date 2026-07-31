@@ -124,7 +124,7 @@ In giapponese, *Mu* significa letteralmente "il nulla" o "non-esistenza". Ma Jō
 
 Se ponete una domanda basata su premesse false o paradossali a un modello di *reasoning*, la macchina potrà anche rispondervi che la domanda è mal posta: i modelli moderni, addestrati con l'[RLHF](https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback), lo fanno sempre più spesso.
 
-Ne esiste perfino una prova involontaria, e arriva dal paper di Apple che abbiamo appena incontrato. Tra i rompicapo somministrati ai modelli c'era l'attraversamento del fiume. Alcune delle configurazioni testate erano impossibili: nessuna sequenza di mosse avrebbe potuto risolverle, per nessun risolutore al mondo. Diversi modelli se ne accorsero e lo dissero.
+Ne esiste perfino una prova involontaria, e arriva dal paper di Apple che abbiamo appena incontrato. Tra i rompicapo somministrati ai modelli c'era l'attraversamento del fiume. Alcune delle configurazioni testate erano impossibili: nessuna sequenza di mosse avrebbe potuto risolverle. Diversi modelli se ne accorsero e lo dissero.
 
 La griglia di valutazione, però, cercava automaticamente una sequenza di mosse valida. Non trovandola, li segnò come fallimenti. Avevano detto *"Mu"*, e si presero il *Keisaku* proprio per aver dato la risposta giusta.
 
