@@ -42,17 +42,17 @@ jobs:
           path: ~/.cargo/bin
           key: cargo-bin-mdbook-pandoc-${{ env.MDBOOK_PANDOC_VERSION }}-katex-${{ env.MDBOOK_KATEX_VERSION }}
 
+      # La chiave della cache contiene già la versione: se il binario c'è, è quello giusto.
+      # Non interrogarlo con --version, che questi backend non supportano.
       - name: Install mdbook-pandoc
         run: |
-          if ! command -v mdbook-pandoc >/dev/null || [ "$(mdbook-pandoc --version | awk '{print $2}')" != "$MDBOOK_PANDOC_VERSION" ]; then
-            cargo install mdbook-pandoc --version "$MDBOOK_PANDOC_VERSION" --locked
-          fi
+          command -v mdbook-pandoc >/dev/null ||
+            cargo install mdbook-pandoc --version "$MDBOOK_PANDOC_VERSION" --locked --force
 
       - name: Install mdbook-katex
         run: |
-          if ! command -v mdbook-katex >/dev/null || [ "$(mdbook-katex --version | awk '{print $2}')" != "$MDBOOK_KATEX_VERSION" ]; then
-            cargo install mdbook-katex --version "$MDBOOK_KATEX_VERSION" --locked
-          fi
+          command -v mdbook-katex >/dev/null ||
+            cargo install mdbook-katex --version "$MDBOOK_KATEX_VERSION" --locked --force
 
       - name: Build book
         run: mdbook build
