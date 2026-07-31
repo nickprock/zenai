@@ -38,6 +38,6 @@ documentclass = "report"
 title = "Lo Zen e l'Arte dell'AI"
 subtitle = "Un viaggio nelle analogie tra la filosofia Zen e l'ingegneria dei moderni sistemi di Intelligenza Artificiale"
 author = "Nicola Procopio"
-date = "Versione 0.6.0 — Luglio 2026"
+date = "Versione 0.6.1 — Agosto 2026"
 lang = "it"
 toc = true

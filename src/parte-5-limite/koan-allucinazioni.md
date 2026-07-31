@@ -74,15 +74,19 @@ La macchina, di fatto, si comporta come l'allievo Zen alle prime armi: davanti a
 
 È a questo punto che dobbiamo evitare la trappola dell'antropomorfizzazione. Guardando lo schermo che macina pensieri per secondi o minuti, siamo tentati di proiettare sulla macchina un'attività psicologica. Pensiamo che l'AI stia "soffrendo" lo stesso sfinimento cognitivo del monaco sul cuscino da meditazione.
 
-Non è così. E la conferma non è filosofica, ma scientifica.
+Non è così. E per accorgersene bisogna lasciare la filosofia e passare agli esperimenti in laboratorio.
 
-Nel celebre paper dei ricercatori di Apple [*The Illusion of Thinking*](https://arxiv.org/abs/2506.06941) — quello che ha svelato "l'illusione del pensiero" artificiale — viene documentato in modo spietato il fallimento dei modelli di *reasoning* davanti a problemi logici strutturati, come il classico rompicapo della **Torre di Hanoi**. Lo studio, che prosegue la linea aperta da [*GSM-Symbolic*](https://arxiv.org/abs/2410.05229) (dove bastava perturbare i nomi e i numeri di un problema di matematica elementare per far crollare le prestazioni), dimostra che i LLM, anche quelli dotati di sofisticate catene di pensiero, riescono a completare con successo le mosse iniziali o versioni molto semplici del problema, ma crollano verticalmente non appena la complessità aumenta o le regole vengono minimamente deviate dal pattern standard.
+Nel celebre paper dei ricercatori di Apple [*The Illusion of Thinking*](https://arxiv.org/abs/2506.06941) — quello che ha svelato "l'illusione del pensiero" artificiale — viene documentato il comportamento dei modelli di *reasoning* davanti a problemi logici strutturati, a cominciare dal classico rompicapo della **Torre di Hanoi**. Lo studio individua tre regimi: sui problemi semplici i modelli tradizionali battono quelli dotati di catena di pensiero, sulla complessità media il *reasoning* paga, e oltre una certa soglia crollano entrambi verticalmente a zero. Con un dettaglio che colpisce più del crollo stesso: avvicinandosi alla soglia i modelli **riducono** i token di ragionamento invece di aumentarli, pur avendone ancora a disposizione.
+
+Attorno a questo paper, però, si è aperta una discussione accesa — e vale la pena raccontarla, perché è essa stessa un piccolo koan sul significato della parola "pensare". [Una prima replica](https://arxiv.org/abs/2506.09250) fece notare che nel punto esatto del "collasso" la soluzione della Torre di Hanoi richiede più mosse di quante il modello possa materialmente scriverne — a otto dischi ne servono 255, a quindici oltre trentaduemila — e che nei transcript i modelli lo dichiarano apertamente (*"il pattern continua, ma mi fermo qui per non allungare troppo"*), venendo comunque conteggiati come fallimenti di ragionamento. Una [verifica indipendente](https://arxiv.org/abs/2507.01231) ha poi diviso il conto: sulla Torre di Hanoi il limite è reale e non si spiega solo con la lunghezza dell'output, ma su altri rompicapo il crollo era un artefatto della misura.
+
+La prova più solida di quel limite, allora, non è la Torre di Hanoi ma il lavoro che l'ha preceduta, dello stesso gruppo di ricerca: [*GSM-Symbolic*](https://arxiv.org/abs/2410.05229). Lì bastava cambiare i nomi propri e i numeri di un problema di matematica elementare per far scendere le prestazioni; e bastava aggiungere alla traccia una frase apparentemente pertinente ma ininfluente sul calcolo per farle crollare. Il modello non distingue ciò che serve da ciò che è soltanto presente.
 
 Il motivo? La macchina non sta applicando un vero ragionamento logico universale; sta **imitando gli schemi di ragionamento** presenti nel suo dataset. Sta simulando la *forma* del pensiero.
 
 Qui si consuma la spaccatura fenomenologica totale tra l'Intelligenza Artificiale e lo Zen:
 
-* **L'overthinking dell'AI è barocco e cumulativo:** Davanti al paradosso della Torre di Hanoi o di un Koan, la macchina reagisce per via *positiva* (aggiungendo). Non potendo toccare la realtà del problema, moltiplica i token, costruisce castelli di carte sintattici, allucina nuove regole pur di non fermarsi. L'AI risponde al vuoto saturandolo con una menzogna bellissima.
+* **L'overthinking dell'AI è barocco e cumulativo:** Davanti a un enigma modificato o a un Koan, la macchina reagisce per via *positiva* (aggiungendo). Non potendo toccare la realtà del problema, moltiplica i token, costruisce castelli di carte sintattici, allucina nuove regole pur di non fermarsi. L'AI risponde al vuoto saturandolo con una menzogna bellissima.
 * **L'overthinking dello Zen è sottrattivo:** L'allievo sul cuscino vive una tensione reale, esistenziale e corporea. Il Koan serve a sfinire l'intelletto per costringerlo a fare l'esatto opposto della macchina: **mollare la presa**. Il *Satori* non è la generazione della risposta suprema, ma il crollo definitivo di ogni sovrastruttura. L'umano risponde al Koan liberandosi del linguaggio; la macchina risponde al Koan rimanendone prigioniera.
 
 L'allucinazione dell'AI, quindi, non è un Satori involontario. È il trionfo della gabbia sintattica: la dimostrazione che una mente fatta solo di puro calcolo, se separata dall'esperienza diretta del reale, è intrinsecamente destinata a delirare non appena finisce la mappa.
@@ -104,7 +108,9 @@ L'allucinazione da overthinking si genera proprio in questa frattura:
 * **La mente umana** ha un *grounding* (un radicamento) sensoriale ed esistenziale. Se la nostra logica astratta entra in loop su un paradosso, possiamo fermarci, guardare la stanza, respirare, toccare il tavolo. Possiamo abbandonare il linguaggio e tornare alla realtà nuda della Luna.
 * **La macchina** non ha una stanza in cui tornare. Se la sua catena di pensiero esce dai binari del pattern appreso, non può ancorarsi a un'esperienza extra-linguistica per verificare se ciò che dice ha senso. Ha solo altre parole per giustificare le parole precedenti.
 
-Quando l'AI allucina un castello di carte logico per risolvere un indovinello impossibile, ci sta mostrando il limite invalicabile del puro intelletto separato dalla coscienza. Ci ricorda che la sintassi, per quanto complessa, profonda e stratificata in miliardi di parametri, rimane un puntatore. Se provate a calcolare la Luna partendo solo dallo studio geometrico delle dita, prima o poi inizierete ad allucinare il cielo.
+Quando l'AI allucina un castello di carte logico per risolvere un indovinello impossibile, ci sta mostrando il limite invalicabile del puro intelletto separato dalla coscienza. Ci ricorda che la sintassi, per quanto complessa, profonda e stratificata in miliardi di parametri, rimane un puntatore. 
+
+> Se provate a calcolare la Luna partendo solo dallo studio geometrico delle dita, prima o poi inizierete ad allucinare il cielo.
 
 ![il dito che indica la Luna — verità sintattica vs verità reale](../images/parte-5-limite/dito-e-luna.png)
 
@@ -116,7 +122,13 @@ Nella tradizione dei Koan c’è una risposta che è rimasta scolpita nella stor
 
 In giapponese, *Mu* significa letteralmente "il nulla" o "non-esistenza". Ma Jōshū non stava dicendo "No". Stava facendo qualcosa di molto più radicale: stava rifiutando la domanda. Stava dicendo che la domanda stessa era mal posta, basata su una visione dualistica e limitata della realtà. *Mu* è il rifiuto di giocare alle regole della logica binaria. È il silenzio consapevole che cancella il paradosso.
 
-Se ponete una domanda basata su premesse false o paradossali a un modello di *reasoning*, la macchina potrà anche rispondervi che la domanda è mal posta: i modelli moderni, addestrati con l'[RLHF](https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback), lo fanno sempre più spesso. Ma fate attenzione: anche quel rifiuto è una sequenza di token, generata dallo stesso identico meccanismo di tutte le altre risposte. La macchina è architetturalmente incapace di pronunciare il suo vero "Mu".
+Se ponete una domanda basata su premesse false o paradossali a un modello di *reasoning*, la macchina potrà anche rispondervi che la domanda è mal posta: i modelli moderni, addestrati con l'[RLHF](https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback), lo fanno sempre più spesso.
+
+Ne esiste perfino una prova involontaria, e arriva dal paper di Apple che abbiamo appena incontrato. Tra i rompicapo somministrati ai modelli c'era l'attraversamento del fiume. Alcune delle configurazioni testate erano impossibili: nessuna sequenza di mosse avrebbe potuto risolverle, per nessun risolutore al mondo. Diversi modelli se ne accorsero e lo dissero.
+
+La griglia di valutazione, però, cercava automaticamente una sequenza di mosse valida. Non trovandola, li segnò come fallimenti. Avevano detto *"Mu"*, e si presero il *Keisaku* proprio per aver dato la risposta giusta.
+
+Ma fate attenzione: anche quel rifiuto è una sequenza di token, generata dallo stesso identico meccanismo di tutte le altre risposte. La macchina può **dire** "Mu". Non può **essere** "Mu".
 
 L'architettura dei [Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) è intrinsecamente **autoregressiva**. Questo significa che il software, per design, ha un mandato assoluto: data una sequenza di token, deve calcolare la distribuzione di probabilità e generare il token successivo. E poi quello dopo ancora, finché non emette il token di fine sequenza — che è pur sempre un token, l'ultimo anello della catena statistica, non una scelta. Il silenzio come *atto* non è previsto: ne esiste solo la rappresentazione linguistica. La macchina ha un *horror vacui* matematico.
 
@@ -183,7 +195,7 @@ Quando eseguiamo questo codice, osserviamo la grande verità dei modelli generat
 
 Arrivati a questo punto, diventa chiaro che l’allucinazione da *overthinking* non è un semplice difetto di fabbricazione dei Large Language Models. È, al contrario, la proprietà emergente più onesta di un sistema computazionale puro.
 
-Nel tentativo di eliminare le allucinazioni, i laboratori di ricerca di tutto il mondo continuano a iniettare filtri, sistemi di allineamento (RLHF) e strati di *reasoning* sempre più densi. Ma lo studio di Apple sulla Torre di Hanoi e i loop infiniti delle Catene di Pensiero ci dicono che finché il sistema rimarrà confinato all’interno della pura sintassi, il problema si sposterà solo un po' più in là, manifestandosi sotto forma di menzogne più sofisticate e difficili da smascherare.
+Nel tentativo di eliminare le allucinazioni, i laboratori di ricerca di tutto il mondo continuano a iniettare filtri, sistemi di allineamento (RLHF) e strati di *reasoning* sempre più densi. Ma la fragilità che *GSM-Symbolic* mette a nudo e i loop infiniti delle Catene di Pensiero suggeriscono qualcosa che nessun paper, da solo, può dimostrare: finché il sistema rimarrà confinato all’interno della pura sintassi, il problema si sposterà solo un po' più in là, manifestandosi sotto forma di menzogne più sofisticate e difficili da smascherare.
 
 La vera lezione che l'AI ci offre attraverso i suoi deliri logici non riguarda l'ingegneria del software, ma noi stessi. Lo abbiamo detto [dialogando con i LLM](../parte-4-incontro/dialogare-con-i-llm.md): l'AI è uno specchio della nostra mente concettuale. I suoi loop non fanno che confermarlo.
 

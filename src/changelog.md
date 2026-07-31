@@ -16,6 +16,23 @@ e il versionamento segue uno schema **semantico adattato a un'opera scritta**:
 
 ---
 
+## [0.6.1] — 2026-08-01
+
+### Modificato
+- **Parte V — Il Limite:** revisione della sezione sulla Torre di Hanoi in *Lo Zen e l'arte del Koan e delle Allucinazioni*, su segnalazione di un lettore. Lo studio di Apple *The Illusion of Thinking* passa da prova a caso studio contestato: aggiunto il dibattito metodologico che ne è seguito e promosso *GSM-Symbolic* a fonte principale del limite descritto nel capitolo.
+
+### Aggiunto
+- **Parte V — Il Limite:** nella sezione sul *Mu*, l'episodio dell'attraversamento del fiume — i modelli che riconoscono un rompicapo irrisolvibile e vengono conteggiati come fallimenti dalla griglia di valutazione.
+- **Bibliografia:** Lawsen, *Comment on The Illusion of Thinking*; Dellibarda Varela et al., *Rethinking the Illusion of Thinking*.
+
+### Presente in questa versione
+- **Parte I — La Nascita:** Lo Zen e l'arte della Backpropagation.
+- **Parte II — La Sostanza:** Lo Zen e l'arte del Vector Embedding.
+- **Parte III — Il Mondo:** Lo Zen e l'arte del Context Engineering.
+- **Parte IV — L'Incontro:** Lo Zen e l'arte di dialogare con i LLM.
+- **Parte V — Il Limite:** Lo Zen e l'arte del Koan e delle Allucinazioni.
+- Glossario e Bibliografia.
+
 ## [0.6.0] — 2026-07-24
 
 ### Aggiunto
