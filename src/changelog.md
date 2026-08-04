@@ -16,6 +16,23 @@ e il versionamento segue uno schema **semantico adattato a un'opera scritta**:
 
 ---
 
+## [0.7.0] — 2026-08-04
+
+### Aggiunto
+- **La mappa del libro:** nuova sezione con una mappa concettuale interattiva. Un grafo che collega i concetti Zen, i concetti tecnici, i paragrafi del libro e le citazioni: gli archi pieni sono le analogie su cui il libro poggia, quelli tratteggiati i punti in cui il parallelismo si spezza. Ogni nodo apre una scheda e rimanda al paragrafo che ne parla. Essendo esplorabile solo in modo interattivo, la sezione non compare nell'edizione PDF, che rimanda alla versione online.
+- **Bibliografia navigabile:** dentro la mappa, le fonti del libro sono consultabili come categoria a sé — spenta all'avvio — e ciascuna è collegata al concetto o alla citazione che alimenta, anziché elencata.
+
+### Modificato
+- **Glossario e Bibliografia:** invariati nei contenuti, ma ora raggiungibili anche dalla mappa: ogni concetto porta al proprio riferimento canonico, ogni fonte alla voce corrispondente in bibliografia.
+
+### Presente in questa versione
+- **Parte I — La Nascita:** Lo Zen e l'arte della Backpropagation.
+- **Parte II — La Sostanza:** Lo Zen e l'arte del Vector Embedding.
+- **Parte III — Il Mondo:** Lo Zen e l'arte del Context Engineering.
+- **Parte IV — L'Incontro:** Lo Zen e l'arte di dialogare con i LLM.
+- **Parte V — Il Limite:** Lo Zen e l'arte del Koan e delle Allucinazioni.
+- Mappa del libro, Glossario e Bibliografia.
+
 ## [0.6.1] — 2026-08-01
 
 ### Modificato

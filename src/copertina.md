@@ -8,7 +8,7 @@
 
 di **Nicola Procopio**
 
-Versione 0.6.1 — Agosto 2026
+Versione 0.7.0 — Agosto 2026
 
 </div>
 

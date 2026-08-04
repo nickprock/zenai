@@ -1,0 +1,334 @@
+/*
+ * Stili della mappa concettuale interattiva.
+ * I colori derivano dalle variabili dei temi mdBook, con una palette
+ * propria per i quattro tipi di nodo, ridefinita sui temi scuri.
+ */
+
+/* Il paragrafo di ripiego esiste solo per il PDF: pandoc scarta i blocchi
+   HTML grezzi, quindi sulla carta resta questo e sparisce la mappa. */
+.solo-stampa { display: none; }
+
+.zm-intro { margin-bottom: 1.4rem; }
+
+.zenai-mappa {
+  --zm-zen: #6d4aa8;
+  --zm-ai: #0e7490;
+  --zm-sezione: #3d7a52;
+  --zm-citazione: #a26207;
+  --zm-opera: #ab3a68;
+  --zm-analogia: #7c5cbf;
+  --zm-rottura: #c2410c;
+  --zm-neutro: rgba(120, 128, 140, 0.45);
+  --zm-bordo: var(--table-border-color, rgba(128, 128, 128, 0.3));
+  --zm-superficie: var(--quote-bg, rgba(128, 128, 128, 0.08));
+
+  margin: 1.6rem 0 0.6rem;
+}
+
+html.ayu .zenai-mappa,
+html.coal .zenai-mappa,
+html.navy .zenai-mappa {
+  --zm-zen: #b09bf0;
+  --zm-ai: #4cc4ee;
+  --zm-sezione: #6fd39a;
+  --zm-citazione: #f0b846;
+  --zm-opera: #f291b5;
+  --zm-analogia: #9d86e8;
+  --zm-rottura: #f97f5d;
+  --zm-neutro: rgba(160, 172, 188, 0.4);
+}
+
+/* La mappa ha bisogno di più respiro della colonna di testo. */
+body.pagina-mappa .content main { max-width: min(1200px, 100%); }
+
+/* --- Barra dei controlli ------------------------------------------ */
+.zm-barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.zm-ricerca,
+.zm-select {
+  font: inherit;
+  font-size: 0.87rem;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--zm-bordo);
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+}
+
+.zm-ricerca { flex: 1 1 15rem; min-width: 11rem; }
+.zm-ricerca:focus, .zm-select:focus { outline: 2px solid var(--links); outline-offset: 1px; }
+
+.zm-tipi { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+
+.zm-chip {
+  font: inherit;
+  font-size: 0.78rem;
+  line-height: 1;
+  padding: 0.42rem 0.66rem;
+  border-radius: 999px;
+  border: 1px solid var(--zm-bordo);
+  background: transparent;
+  color: var(--fg);
+  opacity: 0.5;
+  cursor: pointer;
+}
+.zm-chip::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em; height: 0.55em;
+  border-radius: 50%;
+  margin-right: 0.4em;
+  background: currentColor;
+}
+.zm-chip.attivo { opacity: 1; }
+.zm-chip.n-zen.attivo { color: var(--zm-zen); border-color: var(--zm-zen); }
+.zm-chip.n-ai.attivo { color: var(--zm-ai); border-color: var(--zm-ai); }
+.zm-chip.n-sezione.attivo { color: var(--zm-sezione); border-color: var(--zm-sezione); }
+.zm-chip.n-citazione.attivo { color: var(--zm-citazione); border-color: var(--zm-citazione); }
+.zm-chip.n-opera.attivo { color: var(--zm-opera); border-color: var(--zm-opera); }
+
+.zm-reset {
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.42rem 0.7rem;
+  border-radius: 5px;
+  border: 1px solid var(--zm-bordo);
+  background: transparent;
+  color: var(--fg);
+  opacity: 0.75;
+  cursor: pointer;
+}
+.zm-reset:hover { opacity: 1; }
+
+/* --- Scena: grafo + pannello -------------------------------------- */
+.zm-scena {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 19rem;
+  gap: 0.9rem;
+  align-items: stretch;
+}
+
+.zm-telaio {
+  border: 1px solid var(--zm-bordo);
+  border-radius: 8px;
+  background: var(--zm-superficie);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.zm-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.zm-svg.in-pan { cursor: grabbing; }
+
+/* --- Archi -------------------------------------------------------- */
+.zm-arco {
+  stroke: var(--zm-neutro);
+  stroke-width: 1;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.zm-arco.a-analogia { stroke: var(--zm-analogia); stroke-width: 2; opacity: 0.75; }
+.zm-arco.a-rottura { stroke: var(--zm-rottura); stroke-width: 2; stroke-dasharray: 6 4; opacity: 0.85; }
+.zm-arco.a-illustra { stroke: var(--zm-citazione); stroke-dasharray: 1.5 3.5; opacity: 0.6; }
+.zm-arco.a-fonte { stroke: var(--zm-opera); stroke-dasharray: 4 2 1 2; opacity: 0.55; }
+.zm-arco.nascosto { display: none; }
+
+/* --- Nodi --------------------------------------------------------- */
+.zm-nodo { cursor: pointer; }
+.zm-nodo.nascosto { display: none; }
+.zm-nodo:focus { outline: none; }
+
+.zm-disco {
+  stroke: var(--bg);
+  stroke-width: 1.5;
+  transition: fill 0.15s ease;
+}
+.n-zen .zm-disco { fill: var(--zm-zen); }
+.n-ai .zm-disco { fill: var(--zm-ai); }
+.n-sezione .zm-disco { fill: var(--zm-sezione); }
+.n-citazione .zm-disco { fill: var(--zm-citazione); }
+.n-opera .zm-disco { fill: var(--zm-opera); }
+
+/* I paragrafi sono i contenitori del libro, non concetti: li rendo cavi,
+   così si leggono come nodi di appoggio anche a colpo d'occhio. */
+.n-sezione .zm-disco { stroke: var(--zm-sezione); stroke-width: 2.5; fill-opacity: 0.35; }
+
+.zm-alone {
+  fill: none;
+  stroke: none;
+  stroke-width: 2.5;
+}
+.zm-nodo.perno .zm-alone,
+.zm-nodo.selezionato .zm-alone,
+.zm-nodo.trovato .zm-alone { stroke: var(--fg); opacity: 0.55; }
+.zm-nodo.trovato .zm-alone { stroke: var(--zm-rottura); opacity: 0.9; }
+
+/* --- Etichette ---------------------------------------------------- */
+.zm-testo {
+  font-family: inherit;
+  font-size: 10.5px;
+  text-anchor: middle;
+  fill: var(--fg);
+  opacity: 0;
+  pointer-events: none;
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  transition: opacity 0.15s ease;
+}
+.zm-testo.nascosto { display: none; }
+/* Paragrafi e concetti Zen restano sempre leggibili: sono l'ossatura del
+   libro. Concetti tecnici e citazioni compaiono al passaggio o con lo zoom,
+   altrimenti la mappa diventa illeggibile. */
+.zm-testo.n-sezione { opacity: 0.9; font-weight: 600; }
+.zm-testo.n-zen { opacity: 0.82; }
+.zenai-mappa.zoomato .zm-testo { opacity: 0.85; }
+.zm-testo.vicino { opacity: 1; }
+.zm-testo.trovato { opacity: 1; fill: var(--zm-rottura); font-weight: 700; }
+
+/* Attenuazione del resto quando si isola un nodo. */
+.zenai-mappa.in-focus .zm-nodo { opacity: 0.18; }
+.zenai-mappa.in-focus .zm-nodo.vicino { opacity: 1; }
+.zenai-mappa.in-focus .zm-arco { opacity: 0.07; }
+.zenai-mappa.in-focus .zm-arco.vicino { opacity: 0.95; }
+.zenai-mappa.in-focus .zm-testo:not(.vicino) { opacity: 0; }
+.zenai-mappa.in-ricerca .zm-nodo:not(.trovato) { opacity: 0.25; }
+
+/* Nomi delle cinque parti, sullo sfondo. */
+.zm-cap text {
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  fill: var(--fg);
+  opacity: 0.11;
+  pointer-events: none;
+  text-transform: uppercase;
+}
+
+/* --- Pannello ----------------------------------------------------- */
+.zm-pannello {
+  border: 1px solid var(--zm-bordo);
+  border-radius: 8px;
+  padding: 0.85rem 0.95rem;
+  background: var(--zm-superficie);
+  font-size: 0.85rem;
+  line-height: 1.45;
+  max-height: 70vh;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+.zm-p-testa { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.5rem; }
+
+.zm-badge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.16rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.zm-badge.n-zen { color: var(--zm-zen); }
+.zm-badge.n-ai { color: var(--zm-ai); }
+.zm-badge.n-sezione { color: var(--zm-sezione); }
+.zm-badge.n-citazione { color: var(--zm-citazione); }
+.zm-badge.n-opera { color: var(--zm-opera); }
+.zm-badge.cap { color: var(--fg); opacity: 0.6; border-style: dashed; }
+
+.zm-p-titolo { margin: 0.2rem 0 0.35rem; font-size: 1.02rem; line-height: 1.3; }
+.zm-kanji { font-weight: 400; opacity: 0.7; }
+.zm-p-fonte { margin: 0 0 0.45rem; opacity: 0.75; font-size: 0.8rem; }
+.zm-p-desc { margin: 0 0 0.7rem; }
+
+/* Impilati, non affiancati: il pannello è stretto e una fonte può averne due. */
+.zm-p-vai {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--links);
+}
+.zm-p-vai:last-of-type { margin-bottom: 0.7rem; }
+
+.zm-p-collegamenti { border-top: 1px solid var(--zm-bordo); padding-top: 0.55rem; }
+.zm-p-collegamenti h4 {
+  margin: 0.55rem 0 0.25rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
+}
+.zm-p-collegamenti ul { list-style: none; margin: 0; padding: 0; }
+.zm-p-collegamenti li { margin: 0.1rem 0; }
+
+.zm-vai-nodo {
+  font: inherit;
+  font-size: 0.82rem;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0.1rem 0;
+  cursor: pointer;
+  color: var(--fg);
+  border-bottom: 1px dotted currentColor;
+}
+.zm-vai-nodo.n-zen { color: var(--zm-zen); }
+.zm-vai-nodo.n-ai { color: var(--zm-ai); }
+.zm-vai-nodo.n-sezione { color: var(--zm-sezione); }
+.zm-vai-nodo.n-citazione { color: var(--zm-citazione); }
+.zm-vai-nodo.n-opera { color: var(--zm-opera); }
+.zm-vai-nodo:hover { border-bottom-style: solid; }
+
+.zm-p-vuoto h3 { margin: 0 0 0.5rem; font-size: 1rem; }
+.zm-p-vuoto p { margin: 0 0 0.6rem; opacity: 0.85; }
+
+/* --- Legenda ------------------------------------------------------ */
+.zm-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 0.7rem;
+  font-size: 0.76rem;
+  opacity: 0.75;
+  align-items: center;
+}
+.zm-legenda i.zm-l {
+  display: inline-block;
+  width: 1.6em;
+  height: 0;
+  margin-right: 0.4em;
+  vertical-align: middle;
+  border-top: 2px solid var(--zm-neutro);
+}
+.zm-legenda i.zm-l.analogia { border-color: var(--zm-analogia); }
+.zm-legenda i.zm-l.rottura { border-color: var(--zm-rottura); border-top-style: dashed; }
+.zm-legenda i.zm-l.illustra { border-color: var(--zm-citazione); border-top-style: dotted; }
+.zm-legenda i.zm-l.fonte { border-color: var(--zm-opera); border-top-style: dashed; }
+.zm-suggerimento { font-style: italic; opacity: 0.8; }
+
+/* --- Schermi stretti ---------------------------------------------- */
+@media (max-width: 900px) {
+  .zm-scena { grid-template-columns: minmax(0, 1fr); }
+  .zm-pannello { max-height: none; }
+}
+
+/* --- Stampa: la mappa non è stampabile, e lo dice ------------------ */
+@media print {
+  .zenai-mappa,
+  .zm-intro { display: none !important; }
+  .solo-stampa { display: block; }
+}

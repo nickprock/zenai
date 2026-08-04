@@ -14,7 +14,8 @@ preferred-dark-theme = "ayu"
 git-repository-url = "https://github.com/nickprock/zenai"
 edit-url-template = "https://github.com/nickprock/zenai/edit/main/{path}"
 site-url = "/zenai/"
-additional-js = ["theme/download-pdf.js"]
+additional-js = ["theme/download-pdf.js", "theme/mappa-data.js", "theme/mappa.js"]
+additional-css = ["theme/mappa.css"]
 
 [output.html.search]
 enable = true
@@ -38,6 +39,6 @@ documentclass = "report"
 title = "Lo Zen e l'Arte dell'AI"
 subtitle = "Un viaggio nelle analogie tra la filosofia Zen e l'ingegneria dei moderni sistemi di Intelligenza Artificiale"
 author = "Nicola Procopio"
-date = "Versione 0.6.1 — Agosto 2026"
+date = "Versione 0.7.0 — Agosto 2026"
 lang = "it"
 toc = true
